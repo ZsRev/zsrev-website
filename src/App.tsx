@@ -43,6 +43,8 @@ type AppStep =
 export type ThemeMode = 'light' | 'dark';
 
 const THEME_STORAGE_KEY = 'emr-pulse-theme';
+const DIAGNOSTIC_API_URL =
+  'https://summer-surf-7657zsrev-diagnostic-proxy.zahidshah343.workers.dev/api/diagnostic';
 
 function resolvePathState(pathname: string): { step: AppStep; seoRoute: SeoRouteKey } {
   const normalized = pathname.replace(/\/+$/, '') || '/';
@@ -418,7 +420,7 @@ export default function App() {
     });
 
     try {
-      const fetchPromise = fetch('/api/diagnostic', {
+      const fetchPromise = fetch(DIAGNOSTIC_API_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ answers: submittedAnswers }),
