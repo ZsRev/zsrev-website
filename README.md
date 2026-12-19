@@ -3,7 +3,7 @@
 </div>
 
 # Run and deploy your AI Studio app
-
+[![Deploy to GitHub Pages](https://github.com/zahidshah343/zsrev-website/actions/workflows/main.yml/badge.svg)](https://github.com/zahidshah343/zsrev-website/actions/workflows/main.yml)
 This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/f0005914-1a76-4309-b828-b7e221f5cfbe
