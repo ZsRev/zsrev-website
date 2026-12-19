@@ -603,9 +603,9 @@ export default function App() {
 
       {step === 'report' && (!answers || !report) && (
         <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col items-center justify-center px-4 py-20 text-center sm:px-6">
-          <h1 className="font-display text-2xl font-bold text-slate-900 dark:text-white">
+          <h2 className="font-display text-2xl font-bold text-slate-900 dark:text-white">
             Generate your practice diagnostic report
-          </h1>
+          </h2>
           <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
             Diagnostic reports are generated dynamically in-session with zero PHI stored on public
             URLs. Answer a few quick workflow checkpoints to view your report.

@@ -4,6 +4,8 @@ import { PainPointsSections } from './PainPointsSections';
 export const LandingView = () => {
   return (
     <div className="landing-view-container">
+      <h1 className="font-display text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl">Prior Authorization & EMR Workflow Consulting</h1>
+
 
       {/* ========================================== */}
       {/* ABOUT INTRO START */}
