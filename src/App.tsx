@@ -463,7 +463,7 @@ export default function App() {
         onToggleTheme={handleToggleTheme}
         onStartDiagnostic={handleStartDiagnostic}
         onGoHome={handleGoHome}
-        onNavigateFreeTools={handleNavigateFreeTools}
+        onNavigateFreeTools={handleNavigateCybersecurity}
         onNavigateServices={handleNavigateServices}
         onNavigateAbout={handleNavigateAbout}
         onNavigateContact={handleNavigateContact}
@@ -629,5 +629,6 @@ export default function App() {
     </div>
   );
 }
+
 
 
