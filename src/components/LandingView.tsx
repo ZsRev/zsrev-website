@@ -16,6 +16,7 @@ interface LandingViewProps {
 
 export const LandingView = ({
   onStartDiagnostic,
+  onStartPAIntake,
   onNavigateBenchmark,
   onNavigateDenialCheck,
   onNavigateNpiLookup,
@@ -24,9 +25,10 @@ export const LandingView = ({
   onNavigateModifierGuide,
   onNavigateTimelyFiling,
 }: LandingViewProps) => {
+  const handlePAClick = onStartPAIntake ?? onStartDiagnostic;
+
   return (
     <div className="w-full overflow-x-hidden bg-slate-50 text-slate-900 dark:bg-[#070A0E] dark:text-[#F1F5F9]">
-      {/* HERO SECTION */}
       <section className="mx-auto max-w-6xl px-4 pt-8 pb-12 sm:px-6 sm:pt-12 sm:pb-16">
         <div className="max-w-3xl">
           <span className="inline-flex items-center rounded-md border border-teal-700/20 bg-teal-50 px-2.5 py-1 text-xs font-bold text-[#0F766E] dark:border-[#39FF14]/30 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
@@ -40,7 +42,7 @@ export const LandingView = ({
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-3">
             <button
-              onClick={onStartPAIntake ?? onStartDiagnostic}
+              onClick={handlePAClick}
               className="inline-flex items-center justify-center rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#0d655e] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#2ee010]"
             >
               Claim Your Free Authorizations
@@ -55,10 +57,9 @@ export const LandingView = ({
         </div>
       </section>
 
-      {/* CALCULATORS */}
       <div className="w-full overflow-x-hidden">
         <FreeCalculators
-          onStartDiagnostic={onStartDiagnostic}
+          onStartDiagnostic={handlePAClick}
           onNavigateBenchmark={onNavigateBenchmark}
           onNavigateDenialCheck={onNavigateDenialCheck}
           onNavigateNpiLookup={onNavigateNpiLookup}
@@ -69,12 +70,9 @@ export const LandingView = ({
         />
       </div>
 
-      {/* PAIN POINTS */}
       <div className="w-full overflow-x-hidden">
-        <PainPointsSections />
+        <PainPointsSections onStartDiagnostic={handlePAClick} />
       </div>
     </div>
   );
 };
-
-
