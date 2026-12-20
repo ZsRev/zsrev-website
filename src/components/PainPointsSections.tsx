@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { ArrowRight, ChevronDown, ClipboardList, Receipt } from 'lucide-react';
 
 interface PainPointsSectionsProps {
@@ -63,7 +63,7 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
   return (
     <section
       id="pain-points"
-      className="border-t border-slate-200 bg-white py-16 dark:border-white/10 dark:bg-[#0B1017] sm:py-20"
+      className="border-t border-slate-200 bg-white py-12 dark:border-white/10 dark:bg-[#0B1017] sm:py-16"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="flex flex-col justify-between gap-4 border-b border-slate-200 pb-6 dark:border-white/10 sm:flex-row sm:items-end">
@@ -78,31 +78,31 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
           <button
             type="button"
             onClick={onStartDiagnostic}
-            className="inline-flex min-h-[42px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] whitespace-nowrap shrink-0 cursor-pointer"
+            className="inline-flex w-full sm:w-auto min-h-[42px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
           >
             <span>Open full diagnostic report</span>
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
           </button>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
-          {/* Section A: Billing & Revenue Cycle Pain Points */}
-          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 dark:border-white/12 dark:bg-white/[0.03]">
+        <div className="mt-6 sm:mt-8 grid grid-cols-1 gap-5 lg:grid-cols-2 lg:items-start">
+          {/* Section A */}
+          <div className="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:p-6 dark:border-white/10 dark:bg-white/[0.03]">
             <button
               type="button"
               onClick={() => setBillingOpen((prev) => !prev)}
               aria-expanded={billingOpen}
-              className="flex w-full items-start justify-between gap-4 text-left cursor-pointer"
+              className="flex w-full items-start justify-between gap-3 sm:gap-4 text-left cursor-pointer"
             >
-              <div className="flex items-start gap-3">
-                <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
-                  <Receipt className="h-5 w-5" aria-hidden="true" />
+              <div className="flex items-start gap-3 min-w-0">
+                <div className="mt-0.5 flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <Receipt className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
                     Section A
                   </span>
-                  <h3 className="mt-0.5 font-display text-lg font-bold text-slate-900 dark:text-white">
+                  <h3 className="mt-0.5 font-display text-base sm:text-lg font-bold text-slate-900 dark:text-white">
                     Billing &amp; Revenue Cycle Pain Points
                   </h3>
                   <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
@@ -119,11 +119,11 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
             </button>
 
             {billingOpen ? (
-              <ul className="mt-5 space-y-3 border-t border-slate-200 pt-5 dark:border-white/10">
+              <ul className="mt-5 flex-1 space-y-3 border-t border-slate-200 pt-5 dark:border-white/10">
                 {BILLING_PAIN_POINTS.map((item) => (
                   <li
                     key={item.title}
-                    className="rounded-xl border border-slate-200 bg-white p-4 dark:border-white/10 dark:bg-[#0B1017]"
+                    className="rounded-xl border border-slate-200 bg-white p-3.5 sm:p-4 dark:border-white/10 dark:bg-[#0B1017]"
                   >
                     <p className="text-sm font-bold text-slate-900 dark:text-white">{item.title}</p>
                     <p className="mt-1 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
@@ -134,35 +134,35 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
               </ul>
             ) : null}
 
-            <div className="mt-5 border-t border-slate-200 pt-4 dark:border-white/10">
+            <div className="mt-auto pt-5 border-t border-slate-200 dark:border-white/10 mt-5">
               <button
                 type="button"
                 onClick={onStartDiagnostic}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#39FF14] cursor-pointer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#39FF14] cursor-pointer text-left"
               >
                 <span>Run the free diagnostic to get your full diagnostic report</span>
-                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               </button>
             </div>
           </div>
 
-          {/* Section B: Administrative & Clinical Workflow Pain Points */}
-          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 dark:border-white/12 dark:bg-white/[0.03]">
+          {/* Section B */}
+          <div className="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:p-6 dark:border-white/10 dark:bg-white/[0.03]">
             <button
               type="button"
               onClick={() => setWorkflowOpen((prev) => !prev)}
               aria-expanded={workflowOpen}
-              className="flex w-full items-start justify-between gap-4 text-left cursor-pointer"
+              className="flex w-full items-start justify-between gap-3 sm:gap-4 text-left cursor-pointer"
             >
-              <div className="flex items-start gap-3">
-                <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
-                  <ClipboardList className="h-5 w-5" aria-hidden="true" />
+              <div className="flex items-start gap-3 min-w-0">
+                <div className="mt-0.5 flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <ClipboardList className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
                     Section B
                   </span>
-                  <h3 className="mt-0.5 font-display text-lg font-bold text-slate-900 dark:text-white">
+                  <h3 className="mt-0.5 font-display text-base sm:text-lg font-bold text-slate-900 dark:text-white">
                     Administrative &amp; Clinical Workflow Pain Points
                   </h3>
                   <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
@@ -179,11 +179,11 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
             </button>
 
             {workflowOpen ? (
-              <ul className="mt-5 space-y-3 border-t border-slate-200 pt-5 dark:border-white/10">
+              <ul className="mt-5 flex-1 space-y-3 border-t border-slate-200 pt-5 dark:border-white/10">
                 {WORKFLOW_PAIN_POINTS.map((item) => (
                   <li
                     key={item.title}
-                    className="rounded-xl border border-slate-200 bg-white p-4 dark:border-white/10 dark:bg-[#0B1017]"
+                    className="rounded-xl border border-slate-200 bg-white p-3.5 sm:p-4 dark:border-white/10 dark:bg-[#0B1017]"
                   >
                     <p className="text-sm font-bold text-slate-900 dark:text-white">{item.title}</p>
                     <p className="mt-1 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
@@ -194,14 +194,14 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
               </ul>
             ) : null}
 
-            <div className="mt-5 border-t border-slate-200 pt-4 dark:border-white/10">
+            <div className="mt-auto pt-5 border-t border-slate-200 dark:border-white/10 mt-5">
               <button
                 type="button"
                 onClick={onStartDiagnostic}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#39FF14] cursor-pointer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#39FF14] cursor-pointer text-left"
               >
                 <span>Run the free diagnostic to get your full diagnostic report</span>
-                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               </button>
             </div>
           </div>
