@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import type { User } from 'firebase/auth';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -624,8 +624,10 @@ export default function App() {
         onNavigateServices={handleNavigateServices}
         onNavigateCybersecurity={handleNavigateCybersecurity}
         onNavigateContact={handleNavigateContact}
+        onNavigateHome={handleGoHome}
       />
     </div>
   );
 }
+
 
