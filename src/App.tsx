@@ -33,7 +33,6 @@ type AppStep =
   | 'report'
   | 'services'
   | 'cybersecurity'
-  | 'pa-intake'
   | 'benchmark'
   | 'contact'
   | 'denial-check'
@@ -78,8 +77,7 @@ function resolvePathState(pathname: string): { step: AppStep; seoRoute: SeoRoute
     return { step: 'services', seoRoute: 'services' };
   }
   if (normalized === '/cybersecurity-resources') {
-    return { step: 'cybersecurity'
-  | 'pa-intake', seoRoute: 'cybersecurity-resources' };
+    return { step: 'cybersecurity', seoRoute: 'cybersecurity-resources' };
   }
   if (normalized === '/contact') {
     return { step: 'contact' as AppStep, seoRoute: 'about' };
@@ -234,8 +232,7 @@ export default function App() {
       void trackEvent('page_view', {
         page_title: SEO_ROUTES.services.title,
       });
-    } else if (step === 'cybersecurity'
-  | 'pa-intake') {
+    } else if (step === 'cybersecurity') {
       void trackEvent('page_view', {
         page_title: SEO_ROUTES['cybersecurity-resources'].title,
       });
@@ -359,8 +356,7 @@ export default function App() {
 
   const handleNavigateCybersecurity = () => {
     setErrorMessage(null);
-    setStep('cybersecurity'
-  | 'pa-intake');
+    setStep('cybersecurity');
     setSeoRoute('cybersecurity-resources');
     syncBrowserPath('/cybersecurity-resources');
     scrollToTop();
@@ -532,8 +528,7 @@ export default function App() {
         />
       )}
 
-      {step === 'cybersecurity'
-  | 'pa-intake' && (
+      {step === 'cybersecurity' && (
         <CybersecurityPage
           onGoHome={handleGoHome}
           onStartDiagnostic={handleStartDiagnostic}
@@ -643,6 +638,7 @@ export default function App() {
     </div>
   );
 }
+
 
 
 

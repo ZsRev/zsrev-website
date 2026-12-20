@@ -27,7 +27,6 @@ export function FreePAIntakeForm({ onBack }: FreePAIntakeFormProps) {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
     setSubmitted(true);
   };
 
@@ -191,4 +190,3 @@ export function FreePAIntakeForm({ onBack }: FreePAIntakeFormProps) {
     </main>
   );
 }
-
