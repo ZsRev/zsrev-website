@@ -91,7 +91,7 @@ export function Footer({
                       onClick={(e) => { e.preventDefault(); onNavigateHome ? onNavigateHome() : onNavigateCybersecurity(); }}
                       className="inline-flex items-center gap-1 hover:text-[#0F766E] dark:hover:text-[#39FF14]"
                     >
-                      <span>Cybersecurity (CISA)</span>
+                      <span>Free Security Tools</span>
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
                   </li>
@@ -154,3 +154,4 @@ export function Footer({
     </>
   );
 }
+

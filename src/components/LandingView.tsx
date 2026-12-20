@@ -29,7 +29,7 @@ export const LandingView = ({
       <section className="mx-auto max-w-6xl px-4 pt-8 pb-12 sm:px-6 sm:pt-12 sm:pb-16">
         <div className="max-w-3xl">
           <span className="inline-flex items-center rounded-md border border-teal-700/20 bg-teal-50 px-2.5 py-1 text-xs font-bold text-[#0F766E] dark:border-[#39FF14]/30 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
-            ZSREV Resolution Â· 4.5 hrs/wk saved
+            ZSREV Resolution · 4.5 hrs/wk saved
           </span>
           <h1 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl leading-tight">
             Clear Your Prior Authorization Backlog in 24 Hours.
@@ -75,3 +75,4 @@ export const LandingView = ({
     </div>
   );
 };
+

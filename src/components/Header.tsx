@@ -1,4 +1,4 @@
-import { Moon, Sun } from 'lucide-react';
+﻿import { Moon, Sun } from 'lucide-react';
 import type { ThemeMode } from '../App';
 
 interface HeaderProps {
@@ -81,7 +81,7 @@ export function Header({
           </div>
         </button>
 
-        {/* EXACT ORDER: About | Our Services | Free Tools */}
+        {/* EXACT ORDER: About | Our Services | Free Security Tools */}
         <nav
           aria-label="Primary Navigation"
           className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700 dark:text-slate-300"
@@ -116,7 +116,7 @@ export function Header({
             }}
             className="hover:text-[#0F766E] dark:hover:text-[#39FF14] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
-            Free Tools
+            Free Security Tools
           </button>
 
           <button
@@ -178,3 +178,4 @@ export function Header({
     </header>
   );
 }
+
