@@ -77,9 +77,9 @@ export function FreeCalculators({
   return (
     <section
       id="free-tools" className="scroll-mt-24"
-      className="border-t border-slate-200 bg-slate-50 py-16 dark:border-white/10 dark:bg-[#070A0E] sm:py-20"
+      className="bg-transparent py-0"
     >
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="w-full">
         <div className="max-w-2xl">
           <div className="mb-2">
             <span className="inline-flex items-center rounded-md bg-teal-50 px-2.5 py-1 text-xs font-bold text-[#0F766E] border border-teal-700/20 dark:bg-[#39FF14]/10 dark:text-[#39FF14] dark:border-[#39FF14]/30">
@@ -87,7 +87,7 @@ export function FreeCalculators({
             </span>
           </div>
           <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
-            Free Practice Calculators Â· No Login or Email Required
+            FREE PRACTICE CALCULATORS · NO LOGIN OR EMAIL REQUIRED
           </span>
           <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl text-balance">
             Quantify your revenue leakage and charting overhead in seconds.
@@ -97,7 +97,7 @@ export function FreeCalculators({
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div className="mt-6 grid grid-cols-1 gap-5">
           {/* Tool 1: Cost Benchmarking Calculator */}
           <article className="flex flex-col justify-between rounded-2xl border border-teal-700/25 bg-white p-6 shadow-sm dark:border-[#39FF14]/30 dark:bg-white/[0.04] sm:p-7">
             <div>
@@ -676,4 +676,6 @@ export function FreeCalculators({
     </section>
   );
 }
+
+
 
