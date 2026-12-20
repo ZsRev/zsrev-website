@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+﻿import { Helmet } from 'react-helmet-async';
 
 export type SeoRouteKey =
   | 'home'
@@ -23,91 +23,91 @@ interface SeoConfig {
   noIndex?: boolean;
 }
 
-const SITE_NAME = 'EMR Pulse';
+const SITE_NAME = 'ZSRev';
 const DEFAULT_ORIGIN =
-  'https://ais-pre-ai5sdcvb2arvttcn7eysq7-454289187961.asia-northeast1.run.app';
+  'https://zsrev.com';
 
 export const SEO_ROUTES: Record<SeoRouteKey, SeoConfig> = {
   home: {
-    title: 'EMR Pulse | EMR Consulting & RCM Denial Management',
+    title: 'ZSRev | EMR Consulting & RCM Denial Management',
     description:
-      'Vendor-neutral EMR consulting & RCM denial management diagnostic for independent medical practices. Quantify revenue leaks in 2 minutes—zero PHI.',
+      'Vendor-neutral EMR & RCM consulting for independent practices. Quantify revenue leaks in 2 minutes—zero PHI.',
     path: '/',
   },
   'free-tools': {
-    title: 'Free RCM Denial & AI Scribe Calculators | EMR Pulse',
+    title: 'Free RCM Denial & AI Scribe Calculators | ZSRev',
     description:
-      'Free RCM denial management & AI scribe ROI tools for independent medical practices. Estimate lost revenue & EMR consulting savings—zero PHI.',
+      'Free RCM denial management & AI scribe ROI tools for independent medical practices. Estimate lost revenue & EMR consulting savingsâ€”zero PHI.',
     path: '/free-tools',
   },
   benchmark: {
-    title: 'Cost Benchmarking & CPT Reimbursement Calculator | EMR Pulse',
+    title: 'Cost Benchmarking & CPT Reimbursement Calculator | ZSRev',
     description:
       'Compare CPT code reimbursement across Medicare, commercial PPO, and Medicaid fee schedules. Free interactive cost benchmarking tool for medical practices.',
     path: '/benchmark',
   },
   'denial-check': {
-    title: 'Denial Reason Quick-Check | EMR Pulse',
+    title: 'Denial Reason Quick-Check | ZSRev',
     description:
       'Check 2026 clearinghouse benchmark denial rates and remediation guidance by payer type and denial reason.',
     path: '/denial-check',
   },
   'npi-lookup': {
-    title: 'NPI Registry & Taxonomy Lookup | EMR Pulse',
+    title: 'NPI Registry & Taxonomy Lookup | ZSRev',
     description:
       'Query the public CMS NPPES NPI Registry to verify provider names, taxonomy codes, and billing addresses.',
     path: '/npi-lookup',
   },
   'payer-directory': {
-    title: 'Payer Portal & EDI Directory | EMR Pulse',
+    title: 'Payer Portal & EDI Directory | ZSRev',
     description:
       'Search Availity, Optum, Medicare MACs, and commercial payer portals alongside ERA/EFT Payer IDs.',
     path: '/payer-directory',
   },
   'credentialing-checklist': {
-    title: 'Credentialing & CAQH Readiness Checklist | EMR Pulse',
+    title: 'Credentialing & CAQH Readiness Checklist | ZSRev',
     description:
       'Interactive readiness checklist for state license expiration, DEA renewal, malpractice COI, and CAQH ProView attestation.',
     path: '/credentialing-checklist',
   },
   'modifier-guide': {
-    title: 'CPT / ICD-10 Modifier & Bundling Guide | EMR Pulse',
+    title: 'CPT / ICD-10 Modifier & Bundling Guide | ZSRev',
     description:
       'Quick-reference guide for Modifiers 25, 59, XE, XP, XS, and XU to prevent NCCI bundling claim rejections.',
     path: '/modifier-guide',
   },
   'timely-filing': {
-    title: 'Timely Filing Limit Calculator | EMR Pulse',
+    title: 'Timely Filing Limit Calculator | ZSRev',
     description:
       'Calculate exact initial submission and appeal deadlines for Medicare, Medicaid, and Commercial claims by Date of Service.',
     path: '/timely-filing',
   },
   services: {
-    title: 'EMR Consulting, Workflow & RCM Services | EMR Pulse',
+    title: 'EMR Consulting, Workflow & RCM Services | ZSRev',
     description:
       'Independent workflow optimization, RCM denial consulting, and vendor-neutral EHR selection services for medical practices.',
     path: '/services',
   },
   about: {
-    title: 'About Syed Zahid Ali | EMR Consulting — EMR Pulse',
+    title: 'About Syed Zahid Ali | EMR Consulting â€” ZSRev',
     description:
       'Independent EMR consulting & RCM denial management guidance by Syed Zahid Ali for independent medical practices before signing an EHR contract.',
     path: '/about',
   },
   'cybersecurity-resources': {
-    title: 'Free Cybersecurity & Ransomware Resources (CISA) | EMR Pulse',
+    title: 'Free Cybersecurity & Ransomware Resources (CISA) | ZSRev',
     description:
       'Official StopRansomware.gov, CISA, and HHS cybersecurity toolkits and checklists for independent medical practices.',
     path: '/cybersecurity-resources',
   },
   diagnostic: {
-    title: 'Free Dynamic EMR & RCM Diagnostic | EMR Pulse',
+    title: 'Free Dynamic EMR & RCM Diagnostic | ZSRev',
     description:
       '100% free branching EMR consulting and RCM denial management diagnostic for independent medical practices. No credit card and zero PHI.',
     path: '/diagnostic',
   },
   report: {
-    title: 'Private Practice Diagnostic Report | EMR Pulse',
+    title: 'Private Practice Diagnostic Report | ZSRev',
     description:
       'Private operational diagnostic report generated for your practice workflow. Not indexed by search engines.',
     path: '/report',
@@ -177,3 +177,4 @@ export function SeoHead({ route }: SeoHeadProps) {
     </Helmet>
   );
 }
+
