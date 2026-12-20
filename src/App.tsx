@@ -42,7 +42,7 @@ type AppStep =
   | 'timely-filing';
 export type ThemeMode = 'light' | 'dark';
 
-const THEME_STORAGE_KEY = 'emr-pulse-theme';
+const THEME_STORAGE_KEY = 'zsrev-theme';
 const DIAGNOSTIC_API_URL =
   'https://summer-surf-7657zsrev-diagnostic-proxy.zahidshah343.workers.dev/api/diagnostic';
 
@@ -628,3 +628,4 @@ export default function App() {
     </div>
   );
 }
+
