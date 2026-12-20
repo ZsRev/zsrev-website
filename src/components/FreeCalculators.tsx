@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import {
   BookOpen,
   Building2,
@@ -76,7 +76,7 @@ export function FreeCalculators({
 
   return (
     <section
-      id="free-tools"
+      id="free-tools" className="scroll-mt-24"
       className="border-t border-slate-200 bg-slate-50 py-16 dark:border-white/10 dark:bg-[#070A0E] sm:py-20"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
@@ -87,7 +87,7 @@ export function FreeCalculators({
             </span>
           </div>
           <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
-            Free Practice Calculators · No Login or Email Required
+            Free Practice Calculators Â· No Login or Email Required
           </span>
           <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl text-balance">
             Quantify your revenue leakage and charting overhead in seconds.
@@ -145,7 +145,7 @@ export function FreeCalculators({
                 }}
                 className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
               >
-                <span>Launch Cost Benchmarking →</span>
+                <span>Launch Cost Benchmarking â†’</span>
               </a>
             </div>
           </article>
@@ -248,7 +248,7 @@ export function FreeCalculators({
                 className="inline-flex w-full min-h-[44px] items-center justify-center rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] dark:focus-visible:outline-[#39FF14] cursor-pointer"
               >
                 Run the full dynamic diagnostic to see your practice&apos;s specific revenue
-                leaks →
+                leaks â†’
               </button>
             </div>
           </article>
@@ -355,7 +355,7 @@ export function FreeCalculators({
                 className="inline-flex w-full min-h-[44px] items-center justify-center rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] dark:focus-visible:outline-[#39FF14] cursor-pointer"
               >
                 Run the full dynamic diagnostic to see your practice&apos;s specific revenue
-                leaks →
+                leaks â†’
               </button>
             </div>
           </article>
@@ -407,7 +407,7 @@ export function FreeCalculators({
                 }}
                 className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
               >
-                <span>Launch Denial Check →</span>
+                <span>Launch Denial Check â†’</span>
               </a>
             </div>
           </article>
@@ -459,7 +459,7 @@ export function FreeCalculators({
                 }}
                 className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
               >
-                <span>Launch Tool →</span>
+                <span>Launch Tool â†’</span>
               </a>
             </div>
           </article>
@@ -511,7 +511,7 @@ export function FreeCalculators({
                 }}
                 className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
               >
-                <span>Launch Tool →</span>
+                <span>Launch Tool â†’</span>
               </a>
             </div>
           </article>
@@ -563,7 +563,7 @@ export function FreeCalculators({
                 }}
                 className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
               >
-                <span>Launch Tool →</span>
+                <span>Launch Tool â†’</span>
               </a>
             </div>
           </article>
@@ -615,7 +615,7 @@ export function FreeCalculators({
                 }}
                 className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
               >
-                <span>Launch Tool →</span>
+                <span>Launch Tool â†’</span>
               </a>
             </div>
           </article>
@@ -667,7 +667,7 @@ export function FreeCalculators({
                 }}
                 className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
               >
-                <span>Launch Tool →</span>
+                <span>Launch Tool â†’</span>
               </a>
             </div>
           </article>
@@ -676,3 +676,4 @@ export function FreeCalculators({
     </section>
   );
 }
+

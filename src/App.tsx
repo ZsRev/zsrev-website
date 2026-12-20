@@ -286,10 +286,7 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleStartPAIntake = () => {
-    setErrorMessage(null);
-    setStep('pa-intake');
-  };
+  const handleStartPAIntake = () => { setErrorMessage(null); setStep('pa-intake'); syncBrowserPath('/pa-intake'); scrollToTop(); };
 
   const handleStartDiagnostic = () => {
     setErrorMessage(null);
@@ -638,6 +635,7 @@ export default function App() {
     </div>
   );
 }
+
 
 
 

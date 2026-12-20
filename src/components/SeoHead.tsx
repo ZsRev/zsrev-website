@@ -89,9 +89,9 @@ export const SEO_ROUTES: Record<SeoRouteKey, SeoConfig> = {
     path: '/services',
   },
   about: {
-    title: 'About Syed Zahid Ali | EMR Consulting â€” ZSRev',
+    title: 'About ZSRev | EMR & RCM Consulting',
     description:
-      'Independent EMR consulting & RCM denial management guidance by Syed Zahid Ali for independent medical practices before signing an EHR contract.',
+      'ZSRev EMR & RCM consulting for independent practices for independent medical practices before signing an EHR contract.',
     path: '/about',
   },
   'cybersecurity-resources': {
@@ -138,7 +138,7 @@ export function SeoHead({ route }: SeoHeadProps) {
     description: SEO_ROUTES.home.description,
     creator: {
       '@type': 'Person',
-      name: 'Syed Zahid Ali',
+      name: 'ZSRev',
       jobTitle: 'Healthcare IT & RCM Advisor',
       sameAs: 'https://linkedin.com/in/zahidshahh',
     },
@@ -177,4 +177,5 @@ export function SeoHead({ route }: SeoHeadProps) {
     </Helmet>
   );
 }
+
 
