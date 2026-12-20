@@ -4,6 +4,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { LandingView } from './components/LandingView';
 import { DiagnosticForm } from './components/DiagnosticForm';
+import { FreePAIntakeForm } from './components/FreePAIntakeForm';
 import { ReportView } from './components/ReportView';
 import { SeoHead, SEO_ROUTES } from './components/SeoHead';
 import type { SeoRouteKey } from './components/SeoHead';
@@ -32,6 +33,7 @@ type AppStep =
   | 'report'
   | 'services'
   | 'cybersecurity'
+  | 'pa-intake'
   | 'benchmark'
   | 'contact'
   | 'denial-check'
@@ -76,7 +78,8 @@ function resolvePathState(pathname: string): { step: AppStep; seoRoute: SeoRoute
     return { step: 'services', seoRoute: 'services' };
   }
   if (normalized === '/cybersecurity-resources') {
-    return { step: 'cybersecurity', seoRoute: 'cybersecurity-resources' };
+    return { step: 'cybersecurity'
+  | 'pa-intake', seoRoute: 'cybersecurity-resources' };
   }
   if (normalized === '/contact') {
     return { step: 'contact' as AppStep, seoRoute: 'about' };
@@ -231,7 +234,8 @@ export default function App() {
       void trackEvent('page_view', {
         page_title: SEO_ROUTES.services.title,
       });
-    } else if (step === 'cybersecurity') {
+    } else if (step === 'cybersecurity'
+  | 'pa-intake') {
       void trackEvent('page_view', {
         page_title: SEO_ROUTES['cybersecurity-resources'].title,
       });
@@ -283,6 +287,11 @@ export default function App() {
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleStartPAIntake = () => {
+    setErrorMessage(null);
+    setStep('pa-intake');
   };
 
   const handleStartDiagnostic = () => {
@@ -350,7 +359,8 @@ export default function App() {
 
   const handleNavigateCybersecurity = () => {
     setErrorMessage(null);
-    setStep('cybersecurity');
+    setStep('cybersecurity'
+  | 'pa-intake');
     setSeoRoute('cybersecurity-resources');
     syncBrowserPath('/cybersecurity-resources');
     scrollToTop();
@@ -496,6 +506,7 @@ export default function App() {
       {step === 'landing' && (
         <LandingView
           onStartDiagnostic={handleStartDiagnostic}
+          onStartPAIntake={handleStartPAIntake}
           onNavigateBenchmark={handleNavigateBenchmark}
           onNavigateDenialCheck={handleNavigateDenialCheck}
           onNavigateNpiLookup={handleNavigateNpiLookup}
@@ -521,7 +532,8 @@ export default function App() {
         />
       )}
 
-      {step === 'cybersecurity' && (
+      {step === 'cybersecurity'
+  | 'pa-intake' && (
         <CybersecurityPage
           onGoHome={handleGoHome}
           onStartDiagnostic={handleStartDiagnostic}
@@ -573,6 +585,8 @@ export default function App() {
           onGoHome={handleGoHome}
         />
       )}
+
+      {step === 'pa-intake' && (<FreePAIntakeForm onBack={handleGoHome} />)}
 
       {step === 'diagnostic' && (
         <DiagnosticForm
@@ -629,6 +643,8 @@ export default function App() {
     </div>
   );
 }
+
+
 
 
 

@@ -4,6 +4,7 @@ import { FreeCalculators } from './FreeCalculators';
 
 interface LandingViewProps {
   onStartDiagnostic: () => void;
+  onStartPAIntake?: () => void;
   onNavigateBenchmark?: () => void;
   onNavigateDenialCheck?: () => void;
   onNavigateNpiLookup?: () => void;
@@ -39,7 +40,7 @@ export const LandingView = ({
           </p>
           <div className="mt-6 flex flex-col sm:flex-row gap-3">
             <button
-              onClick={onStartDiagnostic}
+              onClick={onStartPAIntake ?? onStartDiagnostic}
               className="inline-flex items-center justify-center rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#0d655e] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#2ee010]"
             >
               Claim Your Free Authorizations
@@ -75,4 +76,5 @@ export const LandingView = ({
     </div>
   );
 };
+
 
