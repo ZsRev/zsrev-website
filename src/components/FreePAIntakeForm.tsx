@@ -1,6 +1,5 @@
 ﻿import { useState } from 'react';
 import { ArrowLeft, CheckCircle2, ShieldCheck } from 'lucide-react';
-import { trackEvent } from '../utils/analytics';
 
 interface FreePAIntakeFormProps {
   onBack: () => void;
@@ -28,10 +27,7 @@ export function FreePAIntakeForm({ onBack }: FreePAIntakeFormProps) {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    void trackEvent('free_pa_intake_submit', {
-      practiceName: form.practiceName,
-      payer: form.payer,
-    });
+    
     setSubmitted(true);
   };
 
@@ -195,3 +191,4 @@ export function FreePAIntakeForm({ onBack }: FreePAIntakeFormProps) {
     </main>
   );
 }
+
