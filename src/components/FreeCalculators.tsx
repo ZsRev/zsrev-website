@@ -96,7 +96,7 @@ export function FreeCalculators({
           </p>
         </div>
 
-        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 md:grid-cols-2 md:grid-cols-2">
+        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 md:grid-cols-2 md:grid-cols-2 md:grid-cols-2">
           {/* Tool 1: Cost Benchmarking Calculator */}
           <article className="flex flex-col justify-between rounded-2xl border border-teal-700/25 bg-white p-6 shadow-sm dark:border-[#39FF14]/30 dark:bg-white/[0.04] sm:p-7">
             <div>
