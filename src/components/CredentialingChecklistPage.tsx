@@ -88,7 +88,7 @@ export function CredentialingChecklistPage({
     <main className="flex-1 bg-slate-50 text-slate-900 dark:bg-[#070A0E] dark:text-[#F1F5F9]">
       <section className="mx-auto max-w-5xl px-4 pt-10 pb-10 sm:px-6 sm:pt-14 sm:pb-12">
         <div className="flex flex-col items-center text-center">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
             EMR Pulse Free Tool · Provider Enrollment &amp; Payer Contracting
           </p>
 
@@ -108,7 +108,7 @@ export function CredentialingChecklistPage({
           <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 dark:border-white/10 dark:bg-[#070A0E] sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
-                <span className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                   Readiness Progress
                 </span>
                 <p className="mt-1 font-display text-2xl font-extrabold text-slate-900 dark:text-white tabular-nums">
@@ -121,7 +121,7 @@ export function CredentialingChecklistPage({
 
               <div className="flex items-center gap-3">
                 {isComplete && (
-                  <span className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-300 bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-300">
+                  <span className="inline-flex items-center gap-1.5 rounded-lg border border-teal-300 bg-teal-50 px-3 py-1 text-xs font-bold text-teal-800 dark:border-teal-500/30 dark:bg-teal-500/10 dark:text-teal-300">
                     <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
                     Enrollment Ready
                   </span>
@@ -150,8 +150,8 @@ export function CredentialingChecklistPage({
               <div
                 className={`h-full rounded-full transition-all duration-300 ${
                   isComplete
-                    ? 'bg-emerald-600 dark:bg-[#39FF14]'
-                    : 'bg-[#0F766E] dark:bg-[#39FF14]'
+                    ? 'bg-teal-600 dark:bg-[#14B8A6]'
+                    : 'bg-[#0F766E] dark:bg-[#14B8A6]'
                 }`}
                 style={{ width: `${progressPercent}%` }}
               />
@@ -168,7 +168,7 @@ export function CredentialingChecklistPage({
                   htmlFor={`check-${item.id}`}
                   className={`flex cursor-pointer items-start gap-4 rounded-xl border p-4 transition-colors sm:p-5 ${
                     checked
-                      ? 'border-teal-700/30 bg-teal-50/50 dark:border-[#39FF14]/40 dark:bg-[#39FF14]/[0.05]'
+                      ? 'border-teal-700/30 bg-teal-50/50 dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/[0.05]'
                       : 'border-slate-200 bg-white hover:border-slate-300 dark:border-white/10 dark:bg-[#070A0E] dark:hover:border-white/25'
                   }`}
                 >
@@ -177,14 +177,14 @@ export function CredentialingChecklistPage({
                     type="checkbox"
                     checked={checked}
                     onChange={() => toggleItem(item.id)}
-                    className="mt-1 h-5 w-5 shrink-0 rounded border-slate-300 accent-[#0F766E] focus:ring-2 focus:ring-[#0F766E]/30 dark:accent-[#39FF14] cursor-pointer"
+                    className="mt-1 h-5 w-5 shrink-0 rounded border-slate-300 accent-[#0F766E] focus:ring-2 focus:ring-[#0F766E]/30 dark:accent-[#14B8A6] cursor-pointer"
                   />
                   <div className="flex-1">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <span
                         className={`font-display text-base font-bold ${
                           checked
-                            ? 'text-[#0F766E] line-through dark:text-[#39FF14]'
+                            ? 'text-[#0F766E] line-through dark:text-[#14B8A6]'
                             : 'text-slate-900 dark:text-white'
                         }`}
                       >
@@ -204,7 +204,7 @@ export function CredentialingChecklistPage({
           </div>
 
           <div className="mt-6 flex items-center gap-2.5 text-xs text-slate-500 dark:text-slate-400">
-            <ClipboardCheck className="h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#39FF14]" aria-hidden="true" />
+            <ClipboardCheck className="h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#14B8A6]" aria-hidden="true" />
             <span>Progress saves automatically in your browser. Zero provider PII or license numbers are transmitted.</span>
           </div>
 
@@ -213,7 +213,7 @@ export function CredentialingChecklistPage({
             <button
               type="button"
               onClick={onStartDiagnostic}
-              className="inline-flex w-full min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
+              className="inline-flex w-full min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
             >
               <span>Run the full diagnostic to see your specific revenue leaks →</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />

@@ -50,14 +50,14 @@ export function CybersecurityPage({ onGoHome, onStartDiagnostic }: Cybersecurity
         <button
           type="button"
           onClick={onGoHome}
-          className="inline-flex min-h-[40px] items-center gap-2 text-sm font-medium text-slate-700 transition-colors hover:text-[#0F766E] dark:text-slate-300 dark:hover:text-[#39FF14] cursor-pointer"
+          className="inline-flex min-h-[40px] items-center gap-2 text-sm font-medium text-slate-700 transition-colors hover:text-[#0F766E] dark:text-slate-300 dark:hover:text-[#14B8A6] cursor-pointer"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           <span>Back to overview</span>
         </button>
 
         <div className="mt-6 border-b border-slate-200 pb-8 dark:border-white/10">
-          <div className="flex items-center gap-2 font-mono text-xs font-bold tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+          <div className="flex items-center gap-2 font-mono text-xs font-bold tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
             <ShieldAlert className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>FREE PUBLIC HEALTHCARE IT SECURITY RESOURCES</span>
           </div>
@@ -78,7 +78,7 @@ export function CybersecurityPage({ onGoHome, onStartDiagnostic }: Cybersecurity
               className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-white/12 dark:bg-white/[0.03] dark:shadow-none"
             >
               <div>
-                <p className="font-mono text-xs font-semibold text-[#0F766E] dark:text-[#39FF14]">
+                <p className="font-mono text-xs font-semibold text-[#0F766E] dark:text-[#14B8A6]">
                   {resource.organization}
                 </p>
                 <h2 className="mt-2 font-display text-lg font-bold text-slate-900 dark:text-white">
@@ -94,7 +94,7 @@ export function CybersecurityPage({ onGoHome, onStartDiagnostic }: Cybersecurity
                   href={resource.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0F766E] underline underline-offset-4 transition-colors hover:text-[#0D5F59] dark:text-[#39FF14] dark:hover:text-[#52FF33]"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0F766E] underline underline-offset-4 transition-colors hover:text-[#0D5F59] dark:text-[#14B8A6] dark:hover:text-[#14B8A6]"
                 >
                   <span>Visit official resource</span>
                   <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -105,7 +105,7 @@ export function CybersecurityPage({ onGoHome, onStartDiagnostic }: Cybersecurity
         </div>
 
         <div className="mt-10 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-white/12 dark:bg-white/[0.03] dark:shadow-none sm:p-8">
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
             <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>Practice Readiness Essentials</span>
           </div>
@@ -115,7 +115,7 @@ export function CybersecurityPage({ onGoHome, onStartDiagnostic }: Cybersecurity
           <ul className="mt-4 space-y-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
             {PRACTICE_CHECKLIST.map((item, idx) => (
               <li key={item} className="flex items-start gap-3">
-                <span className="font-mono text-xs font-bold text-[#0F766E] dark:text-[#39FF14] tabular-nums">
+                <span className="font-mono text-xs font-bold text-[#0F766E] dark:text-[#14B8A6] tabular-nums">
                   0{idx + 1}.
                 </span>
                 <span>{item}</span>
@@ -130,7 +130,7 @@ export function CybersecurityPage({ onGoHome, onStartDiagnostic }: Cybersecurity
             <button
               type="button"
               onClick={onStartDiagnostic}
-              className="inline-flex min-h-[42px] items-center justify-center rounded-lg bg-[#0F766E] px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
+              className="inline-flex min-h-[42px] items-center justify-center rounded-lg bg-[#0F766E] px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
             >
               Run Free Workflow Diagnostic
             </button>

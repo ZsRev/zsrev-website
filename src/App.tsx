@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { User } from 'firebase/auth';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -619,7 +619,7 @@ export default function App() {
           <button
             type="button"
             onClick={handleStartDiagnostic}
-            className="mt-6 inline-flex min-h-[46px] items-center justify-center rounded-lg bg-[#0F766E] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
+            className="mt-6 inline-flex min-h-[46px] items-center justify-center rounded-lg bg-[#0F766E] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
           >
             Start Your Free Diagnostic
           </button>

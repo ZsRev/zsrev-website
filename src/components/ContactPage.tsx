@@ -34,7 +34,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
       {/* HERO SECTION */}
       <section className="mx-auto max-w-5xl px-4 pt-12 pb-16 sm:px-6 sm:pt-16 sm:pb-20">
         <div className="text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-teal-700/30 dark:border-[#39FF14]/30 bg-white/[0.04] px-3.5 py-1 text-xs font-semibold text-[#39FF14] shadow-sm backdrop-blur-md">
+          <div className="inline-flex items-center gap-2 rounded-full border border-teal-700/30 dark:border-[#14B8A6]/30 bg-white/[0.04] px-3.5 py-1 text-xs font-semibold text-[#14B8A6] shadow-sm backdrop-blur-md">
             <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span>Direct Access · Fast Remote Advisory</span>
           </div>
@@ -47,7 +47,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
             Whether you need help with independent practice RCM, EMR triage, or custom workflow optimization, reach out directly.
           </p>
 
-          <p className="mt-2 text-xs font-medium text-[#39FF14] tracking-wide">
+          <p className="mt-2 text-xs font-medium text-[#14B8A6] tracking-wide">
             📍 Based in Lahore, Pakistan. Serving US independent practices remotely.
           </p>
         </div>
@@ -55,10 +55,10 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
         {/* DIRECT WHATSAPP & CONTACT CARDS */}
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
           {/* WhatsApp Card */}
-          <div className="flex flex-col justify-between rounded-2xl border border-teal-700/30 dark:border-[#39FF14]/30 bg-white dark:bg-[#0B1017] p-6 shadow-lg shadow-[#39FF14]/5 sm:p-7">
+          <div className="flex flex-col justify-between rounded-2xl border border-teal-700/30 dark:border-[#14B8A6]/30 bg-white dark:bg-[#0B1017] p-6 shadow-lg shadow-[#14B8A6]/5 sm:p-7">
             <div>
               <div className="flex items-center gap-3">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#25D366]/20 text-[#25D366]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#0F766E]/20 text-[#0F766E]">
                   <MessageSquare className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <div>
@@ -76,7 +76,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackEvent('whatsapp_click', { location: 'contact_page' })}
-                className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl bg-[#15803D] px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-[#166534] shadow-md cursor-pointer"
+                className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0F766E] shadow-md cursor-pointer"
               >
                 <MessageSquare className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>Chat with the team on WhatsApp</span>
@@ -88,7 +88,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
           <div className="flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-white/12 bg-white dark:bg-[#0B1017] p-6 shadow-sm sm:p-7">
             <div>
               <div className="flex items-center gap-3">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-teal-700/30 bg-[#0F766E]/20 text-[#39FF14]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-teal-700/30 bg-[#0F766E]/20 text-[#14B8A6]">
                   <Mail className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <div>
@@ -103,7 +103,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
             <div className="mt-6">
               <a
                 href="mailto:contact@zsrev.com"
-                className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-100 px-4 py-3 text-sm font-bold text-slate-900 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/20 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#39FF14] dark:hover:text-[#39FF14]"
+                className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-100 px-4 py-3 text-sm font-bold text-slate-900 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/20 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#14B8A6] dark:hover:text-[#14B8A6]"
               >
                 <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>contact@zsrev.com</span>
@@ -115,7 +115,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
           <div className="flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-white/12 bg-white dark:bg-[#0B1017] p-6 shadow-sm sm:p-7">
             <div>
               <div className="flex items-center gap-3">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-teal-700/30 bg-[#0F766E]/20 text-[#39FF14]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-teal-700/30 bg-[#0F766E]/20 text-[#14B8A6]">
                   <Calendar className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <div>
@@ -133,7 +133,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackEvent('calendly_click', { location: 'contact_page' })}
-                className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-md dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
+                className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-md dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6]"
               >
                 <Calendar className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>Book 15-Min Demo</span>
@@ -147,13 +147,13 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
           <div className="max-w-xl">
             <h2 className="font-display text-2xl font-bold text-slate-900 dark:text-white">Send a Direct Message</h2>
             <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
-              Fill out the form below and we will route your inquiry directly to <span className="text-[#0F766E] font-semibold dark:text-[#39FF14]">contact@zsrev.com</span>.
+              Fill out the form below and we will route your inquiry directly to <span className="text-[#0F766E] font-semibold dark:text-[#14B8A6]">contact@zsrev.com</span>.
             </p>
           </div>
 
           {isSubmitted ? (
-            <div className="mt-8 rounded-xl border border-[#39FF14]/35 bg-[#39FF14]/10 p-6 text-center">
-              <CheckCircle2 className="mx-auto h-10 w-10 text-[#39FF14]" aria-hidden="true" />
+            <div className="mt-8 rounded-xl border border-[#14B8A6]/35 bg-[#14B8A6]/10 p-6 text-center">
+              <CheckCircle2 className="mx-auto h-10 w-10 text-[#14B8A6]" aria-hidden="true" />
               <h3 className="mt-3 font-display text-lg font-bold text-slate-900 dark:text-white">Message Sent Successfully!</h3>
               <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
                 Thank you, {name}. Your inquiry has been sent to Mr. Ali. We will respond within 24 hours.
@@ -185,7 +185,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="e.g. Dr. Sarah Jenkins"
-                    className="mt-2 min-h-[48px] w-full rounded-xl border border-slate-300 bg-slate-50 dark:border-white/25 dark:bg-[#070A0E] px-4 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:border-[#39FF14] focus:outline-none focus:ring-2 focus:ring-[#39FF14]/25"
+                    className="mt-2 min-h-[48px] w-full rounded-xl border border-slate-300 bg-slate-50 dark:border-white/25 dark:bg-[#070A0E] px-4 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:border-[#14B8A6] focus:outline-none focus:ring-2 focus:ring-[#14B8A6]/25"
                   />
                 </div>
 
@@ -200,7 +200,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="e.g. sjenkins@clinic.com"
-                    className="mt-2 min-h-[48px] w-full rounded-xl border border-slate-300 bg-slate-50 dark:border-white/25 dark:bg-[#070A0E] px-4 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:border-[#39FF14] focus:outline-none focus:ring-2 focus:ring-[#39FF14]/25"
+                    className="mt-2 min-h-[48px] w-full rounded-xl border border-slate-300 bg-slate-50 dark:border-white/25 dark:bg-[#070A0E] px-4 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:border-[#14B8A6] focus:outline-none focus:ring-2 focus:ring-[#14B8A6]/25"
                   />
                 </div>
               </div>
@@ -216,7 +216,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="Describe your practice struggle, billing lag, or EHR questions..."
-                  className="mt-2 w-full rounded-xl border border-slate-300 bg-slate-50 dark:border-white/25 dark:bg-[#070A0E] p-4 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:border-[#39FF14] focus:outline-none focus:ring-2 focus:ring-[#39FF14]/25"
+                  className="mt-2 w-full rounded-xl border border-slate-300 bg-slate-50 dark:border-white/25 dark:bg-[#070A0E] p-4 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:border-[#14B8A6] focus:outline-none focus:ring-2 focus:ring-[#14B8A6]/25"
                 />
               </div>
 
@@ -224,7 +224,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#39FF14] px-7 py-3.5 text-sm font-bold text-[#070A0E] transition-colors hover:bg-[#52FF33] shadow-md disabled:opacity-60 cursor-pointer"
+                  className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#14B8A6] px-7 py-3.5 text-sm font-bold text-[#070A0E] transition-colors hover:bg-[#14B8A6] shadow-md disabled:opacity-60 cursor-pointer"
                 >
                   <Send className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>{isSubmitting ? 'Sending Message...' : 'Send Message to Mr. Ali'}</span>
@@ -246,7 +246,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
             <button
               type="button"
               onClick={onStartDiagnostic}
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-md dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-md dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
             >
               <span>Run Free Diagnostic Now</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />

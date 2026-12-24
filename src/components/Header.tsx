@@ -1,4 +1,4 @@
-﻿import { Moon, Sun } from 'lucide-react';
+import { Moon, Sun } from 'lucide-react';
 import type { ThemeMode } from '../App';
 
 interface HeaderProps {
@@ -52,10 +52,10 @@ export function Header({
         <button
           type="button"
           onClick={onGoHome}
-          className="flex items-center gap-2.5 text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F766E] dark:focus-visible:outline-[#39FF14] cursor-pointer shrink-0"
+          className="flex items-center gap-2.5 text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F766E] dark:focus-visible:outline-[#14B8A6] cursor-pointer shrink-0"
         >
           <svg
-            className="h-8 w-8 text-[#0F766E] dark:text-[#39FF14]"
+            className="h-8 w-8 text-[#0F766E] dark:text-[#14B8A6]"
             viewBox="0 0 32 32"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
@@ -69,7 +69,7 @@ export function Header({
               strokeLinecap="round"
               strokeLinejoin="round"
             />
-            <circle cx="19" cy="23" r="2" className="fill-[#0F766E] dark:fill-[#39FF14]" />
+            <circle cx="19" cy="23" r="2" className="fill-[#0F766E] dark:fill-[#14B8A6]" />
           </svg>
           <div className="flex flex-col">
             <span className="font-display text-lg font-extrabold tracking-tight text-slate-900 dark:text-white whitespace-nowrap">
@@ -92,7 +92,7 @@ export function Header({
               e.preventDefault();
               onNavigateAbout();
             }}
-            className="hover:text-[#0F766E] dark:hover:text-[#39FF14] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            className="hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             About
           </button>
@@ -103,7 +103,7 @@ export function Header({
               e.preventDefault();
               onNavigateServices();
             }}
-            className="hover:text-[#0F766E] dark:hover:text-[#39FF14] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            className="hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             Our Services
           </button>
@@ -114,7 +114,7 @@ export function Header({
               e.preventDefault();
               onNavigateFreeTools();
             }}
-            className="hover:text-[#0F766E] dark:hover:text-[#39FF14] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            className="hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             Free Security Tools
           </button>
@@ -125,7 +125,7 @@ export function Header({
               e.preventDefault();
               onNavigateContact();
             }}
-            className="hover:text-[#0F766E] dark:hover:text-[#39FF14] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            className="hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             Contact
           </button>
@@ -137,7 +137,7 @@ export function Header({
             onClick={onToggleTheme}
             aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
             title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-300 bg-slate-100 text-slate-800 transition-colors hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:border-white/15 dark:bg-white/[0.05] dark:text-slate-200 dark:hover:bg-white/[0.1] dark:focus-visible:outline-[#39FF14] shrink-0 cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-300 bg-slate-100 text-slate-800 transition-colors hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:border-white/15 dark:bg-white/[0.05] dark:text-slate-200 dark:hover:bg-white/[0.1] dark:focus-visible:outline-[#14B8A6] shrink-0 cursor-pointer"
           >
             {isDark ? (
               <Sun className="h-4 w-4 text-amber-300" aria-hidden="true" />
@@ -160,7 +160,7 @@ export function Header({
             <button
               type="button"
               onClick={onStartDiagnostic}
-              className="inline-flex min-h-[40px] items-center justify-center rounded-lg bg-[#0F766E] px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] dark:focus-visible:outline-[#39FF14] whitespace-nowrap shrink-0 cursor-pointer"
+              className="inline-flex min-h-[40px] items-center justify-center rounded-lg bg-[#0F766E] px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] dark:focus-visible:outline-[#14B8A6] whitespace-nowrap shrink-0 cursor-pointer"
             >
               Start Diagnostic
             </button>
@@ -168,7 +168,7 @@ export function Header({
             <button
               type="button"
               onClick={currentStep === 'report' ? onStartDiagnostic : onGoHome}
-              className="inline-flex min-h-[40px] items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:border-white/15 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#39FF14]/50 dark:hover:bg-white/[0.08] dark:focus-visible:outline-[#39FF14] whitespace-nowrap shrink-0 cursor-pointer"
+              className="inline-flex min-h-[40px] items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:border-white/15 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#14B8A6]/50 dark:hover:bg-white/[0.08] dark:focus-visible:outline-[#14B8A6] whitespace-nowrap shrink-0 cursor-pointer"
             >
               {currentStep === 'report' ? 'Retake Diagnostic' : 'Exit to Overview'}
             </button>

@@ -34,7 +34,7 @@ export function PrivacyModal({ isOpen, onClose }: PrivacyModalProps) {
       >
         <div className="flex items-start justify-between gap-4 border-b border-slate-200 pb-4 dark:border-white/10">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
               <ShieldCheck className="h-5 w-5" aria-hidden="true" />
             </div>
             <h2
@@ -68,7 +68,7 @@ export function PrivacyModal({ isOpen, onClose }: PrivacyModalProps) {
           <button
             type="button"
             onClick={onClose}
-            className="inline-flex min-h-[40px] items-center justify-center rounded-lg bg-[#0F766E] px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
+            className="inline-flex min-h-[40px] items-center justify-center rounded-lg bg-[#0F766E] px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
           >
             Close
           </button>

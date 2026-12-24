@@ -265,7 +265,7 @@ export function CostBenchmarkPage({
       {/* HERO SECTION */}
       <section className="mx-auto max-w-6xl px-4 pt-10 pb-12 sm:px-6 sm:pt-14 sm:pb-16">
         <div className="flex flex-col items-center text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-teal-700/25 bg-white/80 px-3.5 py-1 text-xs font-semibold text-[#0F766E] shadow-sm backdrop-blur-md dark:border-[#39FF14]/30 dark:bg-white/[0.04] dark:text-[#39FF14]">
+          <div className="inline-flex items-center gap-2 rounded-full border border-teal-700/25 bg-white/80 px-3.5 py-1 text-xs font-semibold text-[#0F766E] shadow-sm backdrop-blur-md dark:border-[#14B8A6]/30 dark:bg-white/[0.04] dark:text-[#14B8A6]">
             <BarChart3 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span>EMR Pulse Free Tool · 2026 Fee Schedule &amp; Cost Benchmarking</span>
           </div>
@@ -285,7 +285,7 @@ export function CostBenchmarkPage({
                 void trackEvent('calendly_click', { location: 'benchmark_sample' });
                 document.getElementById('benchmark-tool')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
               }}
-              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] whitespace-nowrap cursor-pointer"
+              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] whitespace-nowrap cursor-pointer"
             >
               <span>Explore Sample Data</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -296,7 +296,7 @@ export function CostBenchmarkPage({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => void trackEvent('calendly_click', { location: 'benchmark_hero' })}
-              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/15 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#39FF14]/60 dark:hover:text-[#39FF14] whitespace-nowrap"
+              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/15 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#14B8A6]/60 dark:hover:text-[#14B8A6] whitespace-nowrap"
             >
               <Calendar className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Book a Demo</span>
@@ -311,7 +311,7 @@ export function CostBenchmarkPage({
         <div className="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm dark:border-white/12 dark:bg-[#0B1017] sm:p-10">
           <div className="flex flex-col justify-between gap-4 border-b border-slate-200 pb-6 dark:border-white/10 lg:flex-row lg:items-center">
             <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                 Interactive Reimbursement Analyzer
               </p>
               <h2 className="mt-1 font-display text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
@@ -323,7 +323,7 @@ export function CostBenchmarkPage({
             <button
               type="button"
               onClick={() => setIsAiModalOpen(true)}
-              className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-teal-700/30 bg-teal-50 px-4 py-2 text-xs font-bold text-[#0F766E] transition-colors hover:bg-teal-100 dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14] dark:hover:bg-[#39FF14]/20 cursor-pointer whitespace-nowrap"
+              className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-teal-700/30 bg-teal-50 px-4 py-2 text-xs font-bold text-[#0F766E] transition-colors hover:bg-teal-100 dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6] dark:hover:bg-[#14B8A6]/20 cursor-pointer whitespace-nowrap"
             >
               <Sparkles className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Ask Pulse AI</span>
@@ -344,7 +344,7 @@ export function CostBenchmarkPage({
                   id="specialty-select"
                   value={selectedSpecialty}
                   onChange={(e) => handleSpecialtyChange(e.target.value as Specialty)}
-                  className="min-h-[50px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-10 py-3 text-sm font-semibold text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25 cursor-pointer"
+                  className="min-h-[50px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-10 py-3 text-sm font-semibold text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25 cursor-pointer"
                 >
                   {SPECIALTIES.map((spec) => (
                     <option key={spec} value={spec}>
@@ -371,7 +371,7 @@ export function CostBenchmarkPage({
                   id="cpt-select"
                   value={selectedCode}
                   onChange={(e) => setSelectedCode(e.target.value)}
-                  className="min-h-[50px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-10 py-3 text-sm font-semibold text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25 cursor-pointer"
+                  className="min-h-[50px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-10 py-3 text-sm font-semibold text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25 cursor-pointer"
                 >
                   {availableCodes.map((item) => (
                     <option key={item.code} value={item.code}>
@@ -398,7 +398,7 @@ export function CostBenchmarkPage({
                   id="payer-select"
                   value={selectedPayer}
                   onChange={(e) => setSelectedPayer(e.target.value)}
-                  className="min-h-[50px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-10 py-3 text-sm font-semibold text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25 cursor-pointer"
+                  className="min-h-[50px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-10 py-3 text-sm font-semibold text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25 cursor-pointer"
                 >
                   {PAYER_LIST.map((payer) => (
                     <option key={payer} value={payer}>
@@ -417,7 +417,7 @@ export function CostBenchmarkPage({
           {/* Active Code Meta Banner */}
           <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-white/10 dark:bg-white/[0.02]">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="font-mono text-xs font-bold text-[#0F766E] dark:text-[#39FF14]">
+              <span className="font-mono text-xs font-bold text-[#0F766E] dark:text-[#14B8A6]">
                 {activeCpt.code} · {activeCpt.category} ({selectedSpecialty})
               </span>
               <span className="text-xs text-slate-500 dark:text-slate-400">
@@ -449,7 +449,7 @@ export function CostBenchmarkPage({
                 </div>
                 <div className="h-3 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-white/10">
                   <div
-                    className="h-full rounded-full bg-[#0F766E] dark:bg-[#39FF14] transition-all duration-300"
+                    className="h-full rounded-full bg-[#0F766E] dark:bg-[#14B8A6] transition-all duration-300"
                     style={{ width: `${Math.min(100, (activeCpt.commercialAverage / 3000) * 100)}%` }}
                   />
                 </div>
@@ -490,7 +490,7 @@ export function CostBenchmarkPage({
 
             <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-white/10 dark:bg-white/[0.02]">
               <div className="flex items-center gap-2.5">
-                <Info className="h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#39FF14]" aria-hidden="true" />
+                <Info className="h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#14B8A6]" aria-hidden="true" />
                 <span className="text-xs text-slate-700 dark:text-slate-300">
                   Commercial realization is <span className="font-bold text-slate-900 dark:text-white">+{Math.round(((activeCpt.commercialAverage - activeCpt.medicareRate) / activeCpt.medicareRate) * 100)}%</span> above Medicare baseline for this code.
                 </span>
@@ -513,7 +513,7 @@ export function CostBenchmarkPage({
           <div className="w-full max-w-lg rounded-2xl border border-slate-200 bg-white p-6 shadow-xl dark:border-white/15 dark:bg-[#0B1017] sm:p-8">
             <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-2">
-                <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-teal-50 text-[#0F766E] dark:bg-[#39FF14]/15 dark:text-[#39FF14]">
+                <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-teal-50 text-[#0F766E] dark:bg-[#14B8A6]/15 dark:text-[#14B8A6]">
                   <Sparkles className="h-4 w-4" aria-hidden="true" />
                 </div>
                 <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">
@@ -551,7 +551,7 @@ export function CostBenchmarkPage({
                     value={aiQuery}
                     onChange={(e) => setAiQuery(e.target.value)}
                     placeholder="e.g. Average commercial multiplier for CPT 99214, or common denial reasons for BCBS"
-                    className="min-h-[46px] w-full rounded-xl border border-slate-300 bg-slate-50 pl-10 pr-4 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:placeholder:text-slate-500 dark:focus:border-[#39FF14]"
+                    className="min-h-[46px] w-full rounded-xl border border-slate-300 bg-slate-50 pl-10 pr-4 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:placeholder:text-slate-500 dark:focus:border-[#14B8A6]"
                   />
                 </div>
               </div>
@@ -560,7 +560,7 @@ export function CostBenchmarkPage({
                 <button
                   type="submit"
                   disabled={isAiSearching}
-                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] disabled:opacity-60 dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] whitespace-nowrap cursor-pointer"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] disabled:opacity-60 dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] whitespace-nowrap cursor-pointer"
                 >
                   <Search className="h-4 w-4" aria-hidden="true" />
                   <span>{isAiSearching ? 'Analyzing Benchmarks...' : 'Ask Pulse AI'}</span>
@@ -572,9 +572,9 @@ export function CostBenchmarkPage({
               <div
                 role="region"
                 aria-label="AI Search Result"
-                className="mt-5 rounded-xl border border-teal-700/30 bg-teal-50/70 p-4 text-sm text-slate-800 dark:border-[#39FF14]/35 dark:bg-[#39FF14]/[0.06] dark:text-slate-200"
+                className="mt-5 rounded-xl border border-teal-700/30 bg-teal-50/70 p-4 text-sm text-slate-800 dark:border-[#14B8A6]/35 dark:bg-[#14B8A6]/[0.06] dark:text-slate-200"
               >
-                <p className="font-bold text-[#0F766E] dark:text-[#39FF14]">Pulse AI Intelligence Result</p>
+                <p className="font-bold text-[#0F766E] dark:text-[#14B8A6]">Pulse AI Intelligence Result</p>
                 <p className="mt-1.5 leading-relaxed text-xs sm:text-sm">{aiResponse}</p>
               </div>
             )}
@@ -584,9 +584,9 @@ export function CostBenchmarkPage({
 
       {/* BOTTOM CTA: STANDARDIZED EMR PULSE DIAGNOSTIC REDIRECT */}
       <section className="mx-auto max-w-5xl px-4 pb-16 sm:px-6">
-        <div className="flex flex-col items-center justify-between gap-6 rounded-2xl border border-teal-700/25 bg-white p-8 text-center shadow-sm dark:border-[#39FF14]/30 dark:bg-[#0A192F] dark:shadow-none sm:flex-row sm:text-left sm:p-10">
+        <div className="flex flex-col items-center justify-between gap-6 rounded-2xl border border-teal-700/25 bg-white p-8 text-center shadow-sm dark:border-[#14B8A6]/30 dark:bg-[#0A192F] dark:shadow-none sm:flex-row sm:text-left sm:p-10">
           <div className="max-w-2xl">
-            <div className="flex items-center justify-center gap-2 text-xs font-semibold text-[#0F766E] dark:text-[#39FF14] sm:justify-start">
+            <div className="flex items-center justify-center gap-2 text-xs font-semibold text-[#0F766E] dark:text-[#14B8A6] sm:justify-start">
               <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>100% Free · Vendor-Neutral Advisory</span>
             </div>
@@ -602,7 +602,7 @@ export function CostBenchmarkPage({
             <button
               type="button"
               onClick={onStartDiagnostic}
-              className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-md dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] whitespace-nowrap cursor-pointer"
+              className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3.5 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-md dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] whitespace-nowrap cursor-pointer"
             >
               <span>Run the full diagnostic</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />

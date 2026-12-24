@@ -152,7 +152,7 @@ export function PayerDirectoryPage({ onStartDiagnostic }: PayerDirectoryPageProp
     <main className="flex-1 bg-slate-50 text-slate-900 dark:bg-[#070A0E] dark:text-[#F1F5F9]">
       <section className="mx-auto max-w-5xl px-4 pt-10 pb-10 sm:px-6 sm:pt-14 sm:pb-12">
         <div className="flex flex-col items-center text-center">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
             EMR Pulse Free Tool · Billing &amp; Front-Desk EDI Reference
           </p>
 
@@ -184,7 +184,7 @@ export function PayerDirectoryPage({ onStartDiagnostic }: PayerDirectoryPageProp
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search by payer name, MAC, clearinghouse, or ERA/EFT Payer ID (e.g., Availity, Optum, 87726)..."
-                className="min-h-[48px] w-full rounded-xl border border-slate-300 bg-slate-50 pl-10 pr-4 py-2.5 text-sm font-medium text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25"
+                className="min-h-[48px] w-full rounded-xl border border-slate-300 bg-slate-50 pl-10 pr-4 py-2.5 text-sm font-medium text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25"
               />
             </div>
 
@@ -199,7 +199,7 @@ export function PayerDirectoryPage({ onStartDiagnostic }: PayerDirectoryPageProp
                       onClick={() => setActiveCategory(category)}
                       className={`min-h-[36px] rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
                         isActive
-                          ? 'border-[#0F766E] bg-[#0F766E] text-white dark:border-[#39FF14] dark:bg-[#39FF14] dark:text-[#070A0E]'
+                          ? 'border-[#0F766E] bg-[#0F766E] text-white dark:border-[#14B8A6] dark:bg-[#14B8A6] dark:text-[#070A0E]'
                           : 'border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 dark:border-white/12 dark:bg-white/[0.03] dark:text-slate-300'
                       }`}
                     >
@@ -244,7 +244,7 @@ export function PayerDirectoryPage({ onStartDiagnostic }: PayerDirectoryPageProp
                 >
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500 dark:text-slate-400">
-                      <span className="font-bold text-[#0F766E] dark:text-[#39FF14]">
+                      <span className="font-bold text-[#0F766E] dark:text-[#14B8A6]">
                         {entry.category}
                       </span>
                       <span aria-hidden="true">·</span>
@@ -274,7 +274,7 @@ export function PayerDirectoryPage({ onStartDiagnostic }: PayerDirectoryPageProp
                       href={entry.portalUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-lg border border-teal-700/30 bg-teal-50 px-3.5 py-2 text-xs font-bold text-[#0F766E] transition-colors hover:bg-[#0F766E] hover:text-white dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14] dark:hover:bg-[#39FF14] dark:hover:text-[#070A0E] whitespace-nowrap shrink-0"
+                      className="inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-lg border border-teal-700/30 bg-teal-50 px-3.5 py-2 text-xs font-bold text-[#0F766E] transition-colors hover:bg-[#0F766E] hover:text-white dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6] dark:hover:bg-[#14B8A6] dark:hover:text-[#070A0E] whitespace-nowrap shrink-0"
                     >
                       <span>{entry.portalName}</span>
                       <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -290,7 +290,7 @@ export function PayerDirectoryPage({ onStartDiagnostic }: PayerDirectoryPageProp
             <button
               type="button"
               onClick={onStartDiagnostic}
-              className="inline-flex w-full min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
+              className="inline-flex w-full min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
             >
               <span>Run the full diagnostic to see your specific revenue leaks →</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />

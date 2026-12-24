@@ -55,7 +55,7 @@ export function ServicesPage({ onStartDiagnostic, onGoHome }: ServicesPageProps)
         <button
           type="button"
           onClick={onGoHome}
-          className="inline-flex min-h-[40px] items-center gap-2 text-sm font-medium text-slate-700 transition-colors hover:text-[#0F766E] dark:text-slate-300 dark:hover:text-[#39FF14] cursor-pointer"
+          className="inline-flex min-h-[40px] items-center gap-2 text-sm font-medium text-slate-700 transition-colors hover:text-[#0F766E] dark:text-slate-300 dark:hover:text-[#14B8A6] cursor-pointer"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           <span>Back to overview</span>
@@ -64,7 +64,7 @@ export function ServicesPage({ onStartDiagnostic, onGoHome }: ServicesPageProps)
         {/* Hero / Header */}
         <div className="mt-6 grid grid-cols-1 items-stretch gap-8 border-b border-slate-200 pb-12 dark:border-white/10 lg:grid-cols-12">
           <div className="lg:col-span-8">
-            <p className="font-mono text-xs font-bold tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+            <p className="font-mono text-xs font-bold tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
               EMR PULSE ADVISORY SERVICES
             </p>
             <h1 className="mt-3 font-display text-[clamp(2rem,3.6vw,3.1rem)] font-extrabold leading-[1.12] tracking-tight text-slate-900 dark:text-white text-balance">
@@ -94,7 +94,7 @@ export function ServicesPage({ onStartDiagnostic, onGoHome }: ServicesPageProps)
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => void trackEvent('calendly_click', { location: 'services_hero' })}
-                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] dark:focus-visible:outline-[#39FF14]"
+                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] dark:focus-visible:outline-[#14B8A6]"
               >
                 <Calendar className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>Book a free 15-min call</span>
@@ -104,7 +104,7 @@ export function ServicesPage({ onStartDiagnostic, onGoHome }: ServicesPageProps)
               <button
                 type="button"
                 onClick={onStartDiagnostic}
-                className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/15 dark:bg-white/[0.04] dark:text-white dark:hover:border-[#39FF14]/60 dark:hover:text-[#39FF14] cursor-pointer"
+                className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/15 dark:bg-white/[0.04] dark:text-white dark:hover:border-[#14B8A6]/60 dark:hover:text-[#14B8A6] cursor-pointer"
               >
                 <span>Run the free diagnostic</span>
                 <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -122,7 +122,7 @@ export function ServicesPage({ onStartDiagnostic, onGoHome }: ServicesPageProps)
             >
               <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
                 <div className="lg:col-span-5">
-                  <span className="font-mono text-xs font-bold text-[#0F766E] dark:text-[#39FF14] tabular-nums">
+                  <span className="font-mono text-xs font-bold text-[#0F766E] dark:text-[#14B8A6] tabular-nums">
                     {pillar.number}.
                   </span>
                   <h2 className="mt-1.5 font-display text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
@@ -144,7 +144,7 @@ export function ServicesPage({ onStartDiagnostic, onGoHome }: ServicesPageProps)
                     {pillar.deliverables.map((item) => (
                       <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-slate-800 dark:text-slate-200">
                         <CheckCircle2
-                          className="mt-0.5 h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#39FF14]"
+                          className="mt-0.5 h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#14B8A6]"
                           aria-hidden="true"
                         />
                         <span>{item}</span>
@@ -160,7 +160,7 @@ export function ServicesPage({ onStartDiagnostic, onGoHome }: ServicesPageProps)
         {/* Bottom Trust + Action Strip */}
         <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-white/12 dark:bg-white/[0.03] dark:shadow-none sm:flex-row sm:items-center sm:p-8">
           <div className="max-w-2xl">
-            <div className="flex items-center gap-2 text-xs font-semibold text-[#0F766E] dark:text-[#39FF14]">
+            <div className="flex items-center gap-2 text-xs font-semibold text-[#0F766E] dark:text-[#14B8A6]">
               <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>100% Vendor-Neutral · Zero PHI Required</span>
             </div>
@@ -177,7 +177,7 @@ export function ServicesPage({ onStartDiagnostic, onGoHome }: ServicesPageProps)
             <button
               type="button"
               onClick={onStartDiagnostic}
-              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] whitespace-nowrap cursor-pointer"
+              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] whitespace-nowrap cursor-pointer"
             >
               <span>Run Free Diagnostic</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -187,7 +187,7 @@ export function ServicesPage({ onStartDiagnostic, onGoHome }: ServicesPageProps)
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => void trackEvent('calendly_click', { location: 'services_footer' })}
-              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/15 dark:bg-white/[0.04] dark:text-white dark:hover:border-[#39FF14]/60 dark:hover:text-[#39FF14] whitespace-nowrap"
+              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/15 dark:bg-white/[0.04] dark:text-white dark:hover:border-[#14B8A6]/60 dark:hover:text-[#14B8A6] whitespace-nowrap"
             >
               <span>Schedule 15-min call</span>
               <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />

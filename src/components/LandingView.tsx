@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { ArrowRight, ShieldCheck } from 'lucide-react';
 import { PainPointsSections } from './PainPointsSections';
 import { FreeCalculators } from './FreeCalculators';
@@ -34,7 +34,7 @@ export const LandingView = ({
       <section className="relative overflow-hidden mx-auto max-w-6xl px-4 pt-10 pb-12 sm:px-6 sm:pt-14 sm:pb-16">
         <div className="relative max-w-3xl">
           <div className="flex flex-col justify-center">
-            <span className="inline-flex w-fit items-center rounded-md border border-teal-700/20 bg-teal-50 px-2.5 py-1 text-xs font-bold text-[#0F766E] dark:border-[#39FF14]/30 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+            <span className="inline-flex w-fit items-center rounded-md border border-teal-700/20 bg-teal-50 px-2.5 py-1 text-xs font-bold text-[#0F766E] dark:border-[#14B8A6]/30 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
               ZSREV Resolution · 4.5 hrs/wk saved
             </span>
             <h1 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl leading-tight">
@@ -47,7 +47,7 @@ export const LandingView = ({
               <button
                 type="button"
                 onClick={handleClaimPA}
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#0d655e] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#2ee010]"
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#0d655e] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6]"
               >
                 <span>Claim Your Free Authorizations</span>
                 <ArrowRight className="h-4 w-4" />
@@ -60,7 +60,7 @@ export const LandingView = ({
               </a>
             </div>
             <div className="mt-4 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
-              <ShieldCheck className="h-4 w-4 text-[#0F766E] dark:text-[#39FF14]" />
+              <ShieldCheck className="h-4 w-4 text-[#0F766E] dark:text-[#14B8A6]" />
               <span>Zero PHI · Handled under signed BAA · No EMR migration required</span>
             </div>
           </div>        </div>
@@ -89,7 +89,7 @@ export const LandingView = ({
       <section id="about" className="border-t border-slate-200 bg-white py-14 dark:border-white/10 dark:bg-[#0B1017] sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
           <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-10 dark:border-white/10 dark:bg-white/[0.03]">
-            <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+            <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
               About ZSREV
             </span>
             <h2 className="mt-2 font-display text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl">

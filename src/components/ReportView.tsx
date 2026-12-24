@@ -57,13 +57,13 @@ interface ReportViewProps {
 function getBarColorClass(severity: RiskGaugeMetric['severity']): string {
   if (severity === 'high') return 'bg-red-600 dark:bg-red-500';
   if (severity === 'moderate') return 'bg-amber-600 dark:bg-amber-400';
-  return 'bg-[#0F766E] dark:bg-[#39FF14]';
+  return 'bg-[#0F766E] dark:bg-[#14B8A6]';
 }
 
 function getSeverityTextClass(severity: RiskGaugeMetric['severity']): string {
   if (severity === 'high') return 'text-red-700 dark:text-red-400';
   if (severity === 'moderate') return 'text-amber-700 dark:text-amber-300';
-  return 'text-[#0F766E] dark:text-[#39FF14]';
+  return 'text-[#0F766E] dark:text-[#14B8A6]';
 }
 
 function getSeverityBadgeClass(severity: RiskGaugeMetric['severity']): string {
@@ -73,7 +73,7 @@ function getSeverityBadgeClass(severity: RiskGaugeMetric['severity']): string {
   if (severity === 'moderate') {
     return 'border-amber-300 bg-amber-50 text-amber-900 dark:border-amber-400/40 dark:bg-amber-400/15 dark:text-amber-200';
   }
-  return 'border-teal-700/30 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/15 dark:text-[#39FF14]';
+  return 'border-teal-700/30 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/15 dark:text-[#14B8A6]';
 }
 
 function getSeverityShortLabel(severity: RiskGaugeMetric['severity']): string {
@@ -368,7 +368,7 @@ export function ReportView({
         <header className="border-b border-slate-200 pb-8 dark:border-white/12">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex flex-wrap items-center gap-2 text-xs text-slate-600 dark:text-slate-400">
-              <span className="font-semibold text-[#0F766E] dark:text-[#39FF14]">
+              <span className="font-semibold text-[#0F766E] dark:text-[#14B8A6]">
                 {pathMeta.shortLabel} Diagnostic Brief
               </span>
               <span aria-hidden="true">·</span>
@@ -382,7 +382,7 @@ export function ReportView({
             <button
               type="button"
               onClick={onRetake}
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 underline underline-offset-4 transition-colors hover:text-[#0F766E] dark:text-slate-400 dark:hover:text-[#39FF14] cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 underline underline-offset-4 transition-colors hover:text-[#0F766E] dark:text-slate-400 dark:hover:text-[#14B8A6] cursor-pointer"
             >
               <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Start New Diagnostic</span>
@@ -408,17 +408,17 @@ export function ReportView({
             <SummaryMetricCard metric={revenueRisk} />
             <SummaryMetricCard metric={workflowRisk} />
 
-            <div className="flex flex-col justify-between rounded-xl border border-teal-700/25 bg-teal-50/80 p-5 dark:border-[#39FF14]/35 dark:bg-[#39FF14]/[0.06]">
+            <div className="flex flex-col justify-between rounded-xl border border-teal-700/25 bg-teal-50/80 p-5 dark:border-[#14B8A6]/35 dark:bg-[#14B8A6]/[0.06]">
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-xs font-semibold text-slate-700 dark:text-slate-300">
                     Estimated Annual Impact
                   </span>
-                  <span className="inline-flex items-center rounded-md border border-teal-700/25 bg-white/80 px-2 py-0.5 text-[11px] font-bold text-[#0F766E] dark:border-[#39FF14]/35 dark:bg-[#070A0E] dark:text-[#39FF14]">
+                  <span className="inline-flex items-center rounded-md border border-teal-700/25 bg-white/80 px-2 py-0.5 text-[11px] font-bold text-[#0F766E] dark:border-[#14B8A6]/35 dark:bg-[#070A0E] dark:text-[#14B8A6]">
                     Conservative
                   </span>
                 </div>
-                <p className="mt-2 font-display text-2xl font-extrabold tracking-tight text-[#0F766E] dark:text-[#39FF14] tabular-nums">
+                <p className="mt-2 font-display text-2xl font-extrabold tracking-tight text-[#0F766E] dark:text-[#14B8A6] tabular-nums">
                   {report.impactRange}
                 </p>
               </div>
@@ -531,7 +531,7 @@ export function ReportView({
                       Key Driver
                     </span>
                   </div>
-                  <p className="mt-1 text-xs font-semibold text-[#0F766E] dark:text-[#39FF14]">
+                  <p className="mt-1 text-xs font-semibold text-[#0F766E] dark:text-[#14B8A6]">
                     {risk.mechanism}
                   </p>
                   <p className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
@@ -567,7 +567,7 @@ export function ReportView({
                     Your Current Setup
                   </span>
                   <span className="inline-flex items-center gap-1.5">
-                    <span className="inline-block h-2.5 w-2.5 rounded-sm bg-[#0F766E] dark:bg-[#39FF14]" />
+                    <span className="inline-block h-2.5 w-2.5 rounded-sm bg-[#0F766E] dark:bg-[#14B8A6]" />
                     Industry Benchmark Target
                   </span>
                 </div>
@@ -601,11 +601,11 @@ export function ReportView({
                       <div className="flex items-center gap-2">
                         <div className="h-2 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-white/10">
                           <div
-                            className="h-full rounded-full bg-[#0F766E] dark:bg-[#39FF14]"
+                            className="h-full rounded-full bg-[#0F766E] dark:bg-[#14B8A6]"
                             style={{ width: `${item.targetPercent}%` }}
                           />
                         </div>
-                        <span className="w-9 text-right font-mono text-[11px] font-bold text-[#0F766E] dark:text-[#39FF14] tabular-nums">
+                        <span className="w-9 text-right font-mono text-[11px] font-bold text-[#0F766E] dark:text-[#14B8A6] tabular-nums">
                           {item.targetPercent}%
                         </span>
                       </div>
@@ -616,8 +616,8 @@ export function ReportView({
             </div>
 
             <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
-              <div className="rounded-xl border border-teal-700/25 bg-teal-50/70 p-5 dark:border-[#39FF14]/30 dark:bg-[#39FF14]/[0.05]">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+              <div className="rounded-xl border border-teal-700/25 bg-teal-50/70 p-5 dark:border-[#14B8A6]/30 dark:bg-[#14B8A6]/[0.05]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                   Conservative Industry Loss Estimate
                 </p>
                 <p className="mt-1.5 font-display text-2xl font-extrabold text-slate-900 dark:text-white tabular-nums">
@@ -664,7 +664,7 @@ export function ReportView({
                     <h3 className="font-display text-base font-bold text-slate-900 dark:text-white">
                       3.{idx + 1} {item.category}
                     </h3>
-                    <p className="mt-1 text-xs font-medium text-[#0F766E] dark:text-[#39FF14]">
+                    <p className="mt-1 text-xs font-medium text-[#0F766E] dark:text-[#14B8A6]">
                       {item.examples}
                     </p>
                   </div>
@@ -719,7 +719,7 @@ export function ReportView({
                       <td className="px-4 py-2.5 font-display font-bold text-slate-900 dark:text-white whitespace-nowrap">
                         {row.vendorName}
                       </td>
-                      <td className="px-4 py-2.5 text-xs font-medium text-[#0F766E] dark:text-[#39FF14] whitespace-nowrap">
+                      <td className="px-4 py-2.5 text-xs font-medium text-[#0F766E] dark:text-[#14B8A6] whitespace-nowrap">
                         {row.solutionType}
                       </td>
                       <td className="px-4 py-2.5 font-mono text-xs font-semibold text-slate-900 dark:text-slate-200 tabular-nums whitespace-nowrap">
@@ -753,7 +753,7 @@ export function ReportView({
               <button
                 type="button"
                 onClick={onNavigateServices}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#39FF14] whitespace-nowrap shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#14B8A6] whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <span>See how EMR Pulse can solve this specific issue</span>
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -777,7 +777,7 @@ export function ReportView({
                       className="flex items-start gap-2.5 text-xs leading-relaxed text-slate-700 dark:text-slate-300 sm:text-sm"
                     >
                       <CheckCircle2
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#39FF14]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#14B8A6]"
                         aria-hidden="true"
                       />
                       <span>{item}</span>
@@ -787,9 +787,9 @@ export function ReportView({
               </div>
 
               {/* Approximate Pricing Block + Highly Visible Disclaimer */}
-              <div className="flex flex-col justify-between gap-4 rounded-xl border border-teal-700/30 bg-teal-50/70 p-5 dark:border-[#39FF14]/35 dark:bg-[#39FF14]/[0.06] lg:col-span-5">
+              <div className="flex flex-col justify-between gap-4 rounded-xl border border-teal-700/30 bg-teal-50/70 p-5 dark:border-[#14B8A6]/35 dark:bg-[#14B8A6]/[0.06] lg:col-span-5">
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                     Approximate Advisory Pricing
                   </span>
                   <p className="mt-2 font-display text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums">
@@ -843,7 +843,7 @@ export function ReportView({
                 void trackEvent('pdf_export');
                 downloadDiagnosticPdf(report, answers, true, reportId, theme);
               }}
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-900 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/20 dark:bg-[#0B1017] dark:text-white dark:hover:border-[#39FF14] dark:hover:text-[#39FF14] whitespace-nowrap shrink-0 cursor-pointer"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-900 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/20 dark:bg-[#0B1017] dark:text-white dark:hover:border-[#14B8A6] dark:hover:text-[#14B8A6] whitespace-nowrap shrink-0 cursor-pointer"
             >
               <Download className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Download PDF</span>
@@ -858,8 +858,8 @@ export function ReportView({
               }}
               className={`inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg border px-4 py-2 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                 showInlineEmail
-                  ? 'border-[#0F766E] bg-teal-50 text-[#0F766E] dark:border-[#39FF14] dark:bg-[#39FF14]/12 dark:text-[#39FF14]'
-                  : 'border-slate-300 bg-white text-slate-900 hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/20 dark:bg-[#0B1017] dark:text-white dark:hover:border-[#39FF14] dark:hover:text-[#39FF14]'
+                  ? 'border-[#0F766E] bg-teal-50 text-[#0F766E] dark:border-[#14B8A6] dark:bg-[#14B8A6]/12 dark:text-[#14B8A6]'
+                  : 'border-slate-300 bg-white text-slate-900 hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/20 dark:bg-[#0B1017] dark:text-white dark:hover:border-[#14B8A6] dark:hover:text-[#14B8A6]'
               }`}
             >
               <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -871,7 +871,7 @@ export function ReportView({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => void trackEvent('calendly_click', { location: 'report_bottom' })}
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] whitespace-nowrap shrink-0"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] whitespace-nowrap shrink-0"
             >
               <Calendar className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Book 15-Min Call</span>
@@ -898,7 +898,7 @@ export function ReportView({
                     if (inlineError) setInlineError(null);
                   }}
                   placeholder="you@yourpractice.com"
-                  className="min-h-[44px] min-w-[200px] flex-1 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-500 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:placeholder:text-slate-500 dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25"
+                  className="min-h-[44px] min-w-[200px] flex-1 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-500 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:placeholder:text-slate-500 dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25"
                 />
 
                 <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
@@ -930,7 +930,7 @@ export function ReportView({
                   <button
                     type="submit"
                     disabled={isPreparingSend}
-                    className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg bg-[#0F766E] px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] disabled:opacity-60 dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] whitespace-nowrap shrink-0 cursor-pointer"
+                    className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-lg bg-[#0F766E] px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] disabled:opacity-60 dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] whitespace-nowrap shrink-0 cursor-pointer"
                   >
                     <span>{isPreparingSend ? 'Preparing...' : 'Send'}</span>
                   </button>
@@ -966,10 +966,10 @@ export function ReportView({
           {emailSentInfo ? (
             <div
               role="status"
-              className="mt-3 flex items-center gap-2.5 rounded-lg border border-emerald-700/30 bg-emerald-50 px-4 py-2.5 text-xs text-slate-900 dark:border-[#39FF14]/45 dark:bg-[#39FF14]/12 dark:text-white"
+              className="mt-3 flex items-center gap-2.5 rounded-lg border border-teal-700/30 bg-teal-50 px-4 py-2.5 text-xs text-slate-900 dark:border-[#14B8A6]/45 dark:bg-[#14B8A6]/12 dark:text-white"
             >
               <CheckCircle2
-                className="h-4 w-4 shrink-0 text-emerald-700 dark:text-[#39FF14]"
+                className="h-4 w-4 shrink-0 text-teal-700 dark:text-[#14B8A6]"
                 aria-hidden="true"
               />
               <span>
@@ -1001,7 +1001,7 @@ export function ReportView({
 
           <p className="mt-5 flex items-start gap-2 border-t border-slate-200 pt-4 text-xs leading-relaxed text-slate-600 dark:border-white/10 dark:text-slate-400">
             <ShieldCheck
-              className="mt-0.5 h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#39FF14]"
+              className="mt-0.5 h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#14B8A6]"
               aria-hidden="true"
             />
             <span>

@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import {
   BookOpen,
   Building2,
@@ -81,11 +81,11 @@ export function FreeCalculators({
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         <div className="max-w-2xl">
           <div className="mb-2">
-            <span className="inline-flex items-center rounded-md bg-teal-50 px-2.5 py-1 text-xs font-bold text-[#0F766E] border border-teal-700/20 dark:bg-[#39FF14]/10 dark:text-[#39FF14] dark:border-[#39FF14]/30">
+            <span className="inline-flex items-center rounded-md bg-teal-50 px-2.5 py-1 text-xs font-bold text-[#0F766E] border border-teal-700/20 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6] dark:border-[#14B8A6]/30">
               ZSREV Analytics Suite
             </span>
           </div>
-          <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+          <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
             FREE PRACTICE CALCULATORS � NO LOGIN OR EMAIL REQUIRED
           </span>
           <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl text-balance">
@@ -98,11 +98,11 @@ export function FreeCalculators({
 
         <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 md:grid-cols-2 md:grid-cols-2 md:grid-cols-2">
           {/* Tool 1: Cost Benchmarking Calculator */}
-          <article className="flex flex-col justify-between rounded-2xl border border-teal-700/25 bg-white p-6 shadow-sm dark:border-[#39FF14]/30 dark:bg-white/[0.04] sm:p-7">
+          <article className="flex flex-col justify-between rounded-2xl border border-teal-700/25 bg-white p-6 shadow-sm dark:border-[#14B8A6]/30 dark:bg-white/[0.04] sm:p-7">
             <div>
               <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                     <Calculator className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -120,8 +120,8 @@ export function FreeCalculators({
                 Instantly check Medicare, commercial PPO, and Medicaid rates for common CPT codes with our interactive fee schedule and AI search assistant.
               </p>
 
-              <div className="mt-6 rounded-xl border border-teal-700/20 bg-teal-50/70 p-4 dark:border-[#39FF14]/30 dark:bg-[#39FF14]/[0.05]">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+              <div className="mt-6 rounded-xl border border-teal-700/20 bg-teal-50/70 p-4 dark:border-[#14B8A6]/30 dark:bg-[#14B8A6]/[0.05]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                   Featured Tool
                 </p>
                 <p className="mt-1 font-display text-base font-bold text-slate-900 dark:text-white">
@@ -142,7 +142,7 @@ export function FreeCalculators({
                     window.dispatchEvent(new PopStateEvent('popstate'));
                   }
                 }}
-                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
+                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6]"
               >
                 <span>Launch Cost Benchmarking →</span>
               </a>
@@ -152,7 +152,7 @@ export function FreeCalculators({
             <div>
               <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                     <DollarSign className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -182,7 +182,7 @@ export function FreeCalculators({
                     step={50}
                     value={monthlyClaims}
                     onChange={(e) => setMonthlyClaims(Number(e.target.value))}
-                    className="min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-mono text-sm font-semibold text-slate-900 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#0B1017] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25"
+                    className="min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-mono text-sm font-semibold text-slate-900 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#0B1017] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25"
                   />
                 </div>
 
@@ -201,7 +201,7 @@ export function FreeCalculators({
                     step={0.5}
                     value={denialRate}
                     onChange={(e) => setDenialRate(Number(e.target.value))}
-                    className="min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-mono text-sm font-semibold text-slate-900 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#0B1017] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25"
+                    className="min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-mono text-sm font-semibold text-slate-900 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#0B1017] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25"
                   />
                 </div>
               </div>
@@ -244,7 +244,7 @@ export function FreeCalculators({
               <button
                 type="button"
                 onClick={onStartDiagnostic}
-                className="inline-flex w-full min-h-[44px] items-center justify-center rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] dark:focus-visible:outline-[#39FF14] cursor-pointer"
+                className="inline-flex w-full min-h-[44px] items-center justify-center rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] dark:focus-visible:outline-[#14B8A6] cursor-pointer"
               >
                 Run the full dynamic diagnostic to see your practice&apos;s specific revenue
                 leaks →
@@ -257,7 +257,7 @@ export function FreeCalculators({
             <div>
               <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                     <Clock className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -287,7 +287,7 @@ export function FreeCalculators({
                     step={1}
                     value={providerCount}
                     onChange={(e) => setProviderCount(Number(e.target.value))}
-                    className="min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-mono text-sm font-semibold text-slate-900 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#0B1017] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25"
+                    className="min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-mono text-sm font-semibold text-slate-900 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#0B1017] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25"
                   />
                 </div>
 
@@ -306,7 +306,7 @@ export function FreeCalculators({
                     step={0.5}
                     value={dailyDocHours}
                     onChange={(e) => setDailyDocHours(Number(e.target.value))}
-                    className="min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-mono text-sm font-semibold text-slate-900 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#0B1017] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25"
+                    className="min-h-[44px] w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2 font-mono text-sm font-semibold text-slate-900 focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#0B1017] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25"
                   />
                 </div>
               </div>
@@ -317,7 +317,7 @@ export function FreeCalculators({
                     <span className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">
                       Annual Hours Saved
                     </span>
-                    <p className="mt-1.5 font-display text-3xl font-extrabold tracking-tight text-[#0F766E] dark:text-[#39FF14] tabular-nums">
+                    <p className="mt-1.5 font-display text-3xl font-extrabold tracking-tight text-[#0F766E] dark:text-[#14B8A6] tabular-nums">
                       {formatNumber(annualHoursSaved)}{' '}
                       <span className="text-base font-bold">hrs</span>
                     </p>
@@ -333,7 +333,7 @@ export function FreeCalculators({
                 </div>
 
                 <div className="mt-3 flex items-center gap-2 border-t border-slate-200 pt-3 text-xs text-slate-600 dark:border-white/10 dark:text-slate-400">
-                  <Calculator className="h-3.5 w-3.5 shrink-0 text-[#0F766E] dark:text-[#39FF14]" aria-hidden="true" />
+                  <Calculator className="h-3.5 w-3.5 shrink-0 text-[#0F766E] dark:text-[#14B8A6]" aria-hidden="true" />
                   <span>
                     Out of {formatNumber(Math.round(annualDocHours))} total charting hours/yr across{' '}
                     {safeProviders} {safeProviders === 1 ? 'provider' : 'providers'}.
@@ -351,7 +351,7 @@ export function FreeCalculators({
               <button
                 type="button"
                 onClick={onStartDiagnostic}
-                className="inline-flex w-full min-h-[44px] items-center justify-center rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] dark:focus-visible:outline-[#39FF14] cursor-pointer"
+                className="inline-flex w-full min-h-[44px] items-center justify-center rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] dark:focus-visible:outline-[#14B8A6] cursor-pointer"
               >
                 Run the full dynamic diagnostic to see your practice&apos;s specific revenue
                 leaks →
@@ -360,11 +360,11 @@ export function FreeCalculators({
           </article>
 
           {/* Tool 4: Denial Reason Quick-Check */}
-          <article className="flex flex-col justify-between rounded-2xl border border-teal-700/25 bg-white p-6 shadow-sm dark:border-[#39FF14]/30 dark:bg-white/[0.04] sm:p-7">
+          <article className="flex flex-col justify-between rounded-2xl border border-teal-700/25 bg-white p-6 shadow-sm dark:border-[#14B8A6]/30 dark:bg-white/[0.04] sm:p-7">
             <div>
               <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                     <FileSearch className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -382,8 +382,8 @@ export function FreeCalculators({
                 Identify the top 2026 benchmark denial rates for your specific payer mix.
               </p>
 
-              <div className="mt-6 rounded-xl border border-teal-700/20 bg-teal-50/70 p-4 dark:border-[#39FF14]/30 dark:bg-[#39FF14]/[0.05]">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+              <div className="mt-6 rounded-xl border border-teal-700/20 bg-teal-50/70 p-4 dark:border-[#14B8A6]/30 dark:bg-[#14B8A6]/[0.05]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                   Payer Intelligence
                 </p>
                 <p className="mt-1 font-display text-base font-bold text-slate-900 dark:text-white">
@@ -404,7 +404,7 @@ export function FreeCalculators({
                     window.dispatchEvent(new PopStateEvent('popstate'));
                   }
                 }}
-                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
+                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6]"
               >
                 <span>Launch Denial Check →</span>
               </a>
@@ -416,7 +416,7 @@ export function FreeCalculators({
             <div>
               <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                     <Building2 className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -435,7 +435,7 @@ export function FreeCalculators({
               </p>
 
               <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-white/10 dark:bg-[#0B1017]">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                   CMS NPPES API v2.1
                 </p>
                 <p className="mt-1 font-display text-base font-bold text-slate-900 dark:text-white">
@@ -456,7 +456,7 @@ export function FreeCalculators({
                     window.dispatchEvent(new PopStateEvent('popstate'));
                   }
                 }}
-                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
+                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6]"
               >
                 <span>Launch Tool →</span>
               </a>
@@ -468,7 +468,7 @@ export function FreeCalculators({
             <div>
               <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                     <Network className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -487,7 +487,7 @@ export function FreeCalculators({
               </p>
 
               <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-white/10 dark:bg-[#0B1017]">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                   EDI &amp; Remittance Reference
                 </p>
                 <p className="mt-1 font-display text-base font-bold text-slate-900 dark:text-white">
@@ -508,7 +508,7 @@ export function FreeCalculators({
                     window.dispatchEvent(new PopStateEvent('popstate'));
                   }
                 }}
-                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
+                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6]"
               >
                 <span>Launch Tool →</span>
               </a>
@@ -520,7 +520,7 @@ export function FreeCalculators({
             <div>
               <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                     <ClipboardCheck className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -539,7 +539,7 @@ export function FreeCalculators({
               </p>
 
               <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-white/10 dark:bg-[#0B1017]">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                   Enrollment Readiness
                 </p>
                 <p className="mt-1 font-display text-base font-bold text-slate-900 dark:text-white">
@@ -560,7 +560,7 @@ export function FreeCalculators({
                     window.dispatchEvent(new PopStateEvent('popstate'));
                   }
                 }}
-                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
+                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6]"
               >
                 <span>Launch Tool →</span>
               </a>
@@ -572,7 +572,7 @@ export function FreeCalculators({
             <div>
               <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                     <BookOpen className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -591,7 +591,7 @@ export function FreeCalculators({
               </p>
 
               <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-white/10 dark:bg-[#0B1017]">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                   Clean-Claim Scrubbing
                 </p>
                 <p className="mt-1 font-display text-base font-bold text-slate-900 dark:text-white">
@@ -612,7 +612,7 @@ export function FreeCalculators({
                     window.dispatchEvent(new PopStateEvent('popstate'));
                   }
                 }}
-                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
+                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6]"
               >
                 <span>Launch Tool →</span>
               </a>
@@ -624,7 +624,7 @@ export function FreeCalculators({
             <div>
               <div className="flex items-start justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                     <CalendarClock className="h-5 w-5" aria-hidden="true" />
                   </div>
                   <div>
@@ -643,7 +643,7 @@ export function FreeCalculators({
               </p>
 
               <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-white/10 dark:bg-[#0B1017]">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                   AR &amp; Appeal Deadlines
                 </p>
                 <p className="mt-1 font-display text-base font-bold text-slate-900 dark:text-white">
@@ -664,7 +664,7 @@ export function FreeCalculators({
                     window.dispatchEvent(new PopStateEvent('popstate'));
                   }
                 }}
-                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
+                className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6]"
               >
                 <span>Launch Tool →</span>
               </a>

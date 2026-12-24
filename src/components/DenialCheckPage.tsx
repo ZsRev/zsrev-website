@@ -216,9 +216,9 @@ function getBadgeStyle(level: BenchmarkData['benchmarkLevel']) {
     case 'High':
       return 'border-amber-300 bg-amber-50 text-amber-800 dark:border-amber-500/30 dark:bg-amber-500/10 dark:text-amber-300';
     case 'Moderate':
-      return 'border-teal-700/30 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]';
+      return 'border-teal-700/30 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]';
     case 'Low':
-      return 'border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-300';
+      return 'border-teal-300 bg-teal-50 text-teal-800 dark:border-teal-500/30 dark:bg-teal-500/10 dark:text-teal-300';
   }
 }
 
@@ -235,7 +235,7 @@ export function DenialCheckPage({
       {/* HERO SECTION */}
       <section className="mx-auto max-w-5xl px-4 pt-10 pb-12 sm:px-6 sm:pt-14 sm:pb-16">
         <div className="flex flex-col items-center text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-teal-700/25 bg-white/90 px-3.5 py-1 text-xs font-semibold text-[#0F766E] shadow-sm backdrop-blur-md dark:border-[#39FF14]/30 dark:bg-white/[0.04] dark:text-[#39FF14]">
+          <div className="inline-flex items-center gap-2 rounded-full border border-teal-700/25 bg-white/90 px-3.5 py-1 text-xs font-semibold text-[#0F766E] shadow-sm backdrop-blur-md dark:border-[#14B8A6]/30 dark:bg-white/[0.04] dark:text-[#14B8A6]">
             <FileSearch className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span>EMR Pulse Free Tool · 2026 Clearinghouse Denial Intelligence</span>
           </div>
@@ -251,7 +251,7 @@ export function DenialCheckPage({
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
             <a
               href="#denial-analyzer"
-              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] whitespace-nowrap cursor-pointer"
+              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] whitespace-nowrap cursor-pointer"
             >
               <span>Explore Denial Benchmark</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -262,7 +262,7 @@ export function DenialCheckPage({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => void trackEvent('calendly_click', { location: 'denial_hero' })}
-              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/15 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#39FF14]/60 dark:hover:text-[#39FF14] whitespace-nowrap"
+              className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/15 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#14B8A6]/60 dark:hover:text-[#14B8A6] whitespace-nowrap"
             >
               <Calendar className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Book a Demo</span>
@@ -276,7 +276,7 @@ export function DenialCheckPage({
       <section id="denial-analyzer" className="mx-auto max-w-4xl px-4 pb-16 sm:px-6">
         <div className="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm dark:border-white/12 dark:bg-[#0B1017] sm:p-10">
           <div className="border-b border-slate-200 pb-6 dark:border-white/10">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
               Interactive Payer Matrix
             </span>
             <h2 className="mt-1 font-display text-xl font-extrabold text-slate-900 dark:text-white sm:text-2xl">
@@ -301,7 +301,7 @@ export function DenialCheckPage({
                   id="payer-type-select"
                   value={selectedPayer}
                   onChange={(e) => setSelectedPayer(e.target.value as PayerType)}
-                  className="min-h-[50px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-10 py-3 text-sm font-semibold text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25 cursor-pointer"
+                  className="min-h-[50px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-10 py-3 text-sm font-semibold text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25 cursor-pointer"
                 >
                   {PAYER_TYPES.map((payer) => (
                     <option key={payer} value={payer}>
@@ -328,7 +328,7 @@ export function DenialCheckPage({
                   id="denial-reason-select"
                   value={selectedReason}
                   onChange={(e) => setSelectedReason(e.target.value as DenialReason)}
-                  className="min-h-[50px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-10 py-3 text-sm font-semibold text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25 cursor-pointer"
+                  className="min-h-[50px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-10 py-3 text-sm font-semibold text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25 cursor-pointer"
                 >
                   {DENIAL_REASONS.map((reason) => (
                     <option key={reason} value={reason}>
@@ -345,14 +345,14 @@ export function DenialCheckPage({
           </div>
 
           {/* DYNAMIC BENCHMARK RESULT CARD */}
-          <div className="mt-8 rounded-2xl border border-teal-700/25 bg-teal-50/50 p-6 dark:border-[#39FF14]/30 dark:bg-[#39FF14]/[0.03] sm:p-7">
+          <div className="mt-8 rounded-2xl border border-teal-700/25 bg-teal-50/50 p-6 dark:border-[#14B8A6]/30 dark:bg-[#14B8A6]/[0.03] sm:p-7">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
-                <span className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                   {selectedPayer} · {selectedReason}
                 </span>
                 <p className="mt-0.5 font-display text-xl font-bold text-slate-900 dark:text-white sm:text-2xl">
-                  Estimated 2026 Denial Rate: <span className="text-[#0F766E] dark:text-[#39FF14] tabular-nums">{currentBenchmark.rate}%</span>
+                  Estimated 2026 Denial Rate: <span className="text-[#0F766E] dark:text-[#14B8A6] tabular-nums">{currentBenchmark.rate}%</span>
                 </p>
               </div>
 
@@ -371,7 +371,7 @@ export function DenialCheckPage({
               </div>
               <div className="h-3 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-white/10">
                 <div
-                  className="h-full rounded-full bg-[#0F766E] dark:bg-[#39FF14] transition-all duration-300"
+                  className="h-full rounded-full bg-[#0F766E] dark:bg-[#14B8A6] transition-all duration-300"
                   style={{ width: `${Math.min(100, (currentBenchmark.rate / 20) * 100)}%` }}
                 />
               </div>
@@ -384,7 +384,7 @@ export function DenialCheckPage({
             {/* ACTIONABLE RECOMMENDATION */}
             <div className="mt-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs dark:border-white/10 dark:bg-[#070A0E]">
               <div className="flex items-start gap-3">
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-teal-50 text-[#0F766E] dark:bg-[#39FF14]/15 dark:text-[#39FF14]">
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-teal-50 text-[#0F766E] dark:bg-[#14B8A6]/15 dark:text-[#14B8A6]">
                   <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
                 </div>
                 <div>
@@ -404,7 +404,7 @@ export function DenialCheckPage({
             <button
               type="button"
               onClick={onStartDiagnostic}
-              className="inline-flex w-full min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
+              className="inline-flex w-full min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
             >
               <span>Run the full diagnostic to see your specific revenue leaks →</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />

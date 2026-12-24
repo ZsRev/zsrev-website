@@ -44,7 +44,7 @@ export function ConfirmEmailModal({
       <div className="w-full max-w-lg rounded-2xl border border-slate-200 bg-white p-6 text-slate-900 shadow-2xl dark:border-white/15 dark:bg-[#0C1118] dark:text-slate-100">
         <div className="flex items-start justify-between gap-4 border-b border-slate-200 pb-4 dark:border-white/10">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
               <Mail className="h-4 w-4" aria-hidden="true" />
             </div>
             <div>
@@ -84,7 +84,7 @@ export function ConfirmEmailModal({
             </div>
             <div className="flex items-baseline justify-between gap-2">
               <span className="font-semibold text-slate-600 dark:text-slate-400">To:</span>
-              <span className="font-mono font-semibold text-[#0F766E] dark:text-[#39FF14]">
+              <span className="font-mono font-semibold text-[#0F766E] dark:text-[#14B8A6]">
                 {recipientEmail}
                 {recipientRole ? ` (${recipientRole})` : ''}
               </span>
@@ -104,9 +104,9 @@ export function ConfirmEmailModal({
             <p className="leading-relaxed text-slate-700 dark:text-slate-200">{bodyPreview}</p>
           </div>
 
-          <div className="flex items-center gap-2 rounded-lg border border-teal-700/25 bg-teal-50 px-3.5 py-2.5 text-slate-800 dark:border-[#39FF14]/25 dark:bg-[#39FF14]/6 dark:text-slate-200">
+          <div className="flex items-center gap-2 rounded-lg border border-teal-700/25 bg-teal-50 px-3.5 py-2.5 text-slate-800 dark:border-[#14B8A6]/25 dark:bg-[#14B8A6]/6 dark:text-slate-200">
             <Paperclip
-              className="h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#39FF14]"
+              className="h-4 w-4 shrink-0 text-[#0F766E] dark:text-[#14B8A6]"
               aria-hidden="true"
             />
             <span className="truncate font-mono text-xs">{attachmentFileName}</span>
@@ -135,7 +135,7 @@ export function ConfirmEmailModal({
             type="button"
             onClick={onConfirm}
             disabled={isSending}
-            className="inline-flex min-h-[42px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] disabled:opacity-60 dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
+            className="inline-flex min-h-[42px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] disabled:opacity-60 dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
           >
             <Send className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>{isSending ? 'Sending email...' : 'Confirm & Send Email'}</span>

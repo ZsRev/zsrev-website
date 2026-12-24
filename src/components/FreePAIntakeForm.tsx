@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { ArrowLeft, CheckCircle2, ShieldCheck } from 'lucide-react';
 
 interface FreePAIntakeFormProps {
@@ -34,7 +34,7 @@ export function FreePAIntakeForm({ onBack }: FreePAIntakeFormProps) {
     return (
       <main className="mx-auto max-w-2xl px-4 py-16 text-slate-900 dark:text-[#F1F5F9] sm:px-6">
         <div className="rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm dark:border-white/10 dark:bg-[#0B1017]">
-          <CheckCircle2 className="mx-auto h-12 w-12 text-[#0F766E] dark:text-[#39FF14]" />
+          <CheckCircle2 className="mx-auto h-12 w-12 text-[#0F766E] dark:text-[#14B8A6]" />
           <h1 className="mt-4 font-display text-2xl font-extrabold">Request Received — 3 Free PA Authorizations</h1>
           <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">
             Our team will reach out within 24 hours to confirm your BAA and begin processing your first three prior authorizations.
@@ -44,7 +44,7 @@ export function FreePAIntakeForm({ onBack }: FreePAIntakeFormProps) {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-lg bg-[#25D366] px-5 py-2.5 text-sm font-bold text-white"
+              className="inline-flex items-center justify-center rounded-lg bg-[#0F766E] px-5 py-2.5 text-sm font-bold text-white"
             >
               Fast-track via WhatsApp
             </a>
@@ -66,13 +66,13 @@ export function FreePAIntakeForm({ onBack }: FreePAIntakeFormProps) {
       <button
         type="button"
         onClick={onBack}
-        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#39FF14]"
+        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#14B8A6]"
       >
         <ArrowLeft className="h-4 w-4" /> Back to Home
       </button>
 
       <div className="mt-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-[#0B1017] sm:p-8">
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-700/20 bg-teal-50 px-3 py-1 text-xs font-bold text-[#0F766E] dark:border-[#39FF14]/30 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-700/20 bg-teal-50 px-3 py-1 text-xs font-bold text-[#0F766E] dark:border-[#14B8A6]/30 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
           <ShieldCheck className="h-3.5 w-3.5" /> Zero PHI · Handled Under Signed BAA
         </span>
         <h1 className="mt-3 font-display text-2xl font-extrabold sm:text-3xl">
@@ -172,7 +172,7 @@ export function FreePAIntakeForm({ onBack }: FreePAIntakeFormProps) {
           <div className="sm:col-span-2 mt-2 flex flex-col sm:flex-row gap-3">
             <button
               type="submit"
-              className="inline-flex items-center justify-center rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E]"
+              className="inline-flex items-center justify-center rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E]"
             >
               Submit 3-Free-PA Request
             </button>

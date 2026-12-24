@@ -98,7 +98,7 @@ export function ModifierGuidePage({ onStartDiagnostic }: ModifierGuidePageProps)
     <main className="flex-1 bg-slate-50 text-slate-900 dark:bg-[#070A0E] dark:text-[#F1F5F9]">
       <section className="mx-auto max-w-5xl px-4 pt-10 pb-10 sm:px-6 sm:pt-14 sm:pb-12">
         <div className="flex flex-col items-center text-center">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
             EMR Pulse Free Tool · CPT &amp; NCCI Unbundling Reference
           </p>
 
@@ -130,7 +130,7 @@ export function ModifierGuidePage({ onStartDiagnostic }: ModifierGuidePageProps)
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search modifier code or scenario (e.g., 25, 59, XE, XS, joint injection, separate encounter)..."
-                className="min-h-[48px] w-full rounded-xl border border-slate-300 bg-slate-50 pl-10 pr-4 py-2.5 text-sm font-medium text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25"
+                className="min-h-[48px] w-full rounded-xl border border-slate-300 bg-slate-50 pl-10 pr-4 py-2.5 text-sm font-medium text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#070A0E] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25"
               />
             </div>
 
@@ -141,7 +141,7 @@ export function ModifierGuidePage({ onStartDiagnostic }: ModifierGuidePageProps)
                   key={mod.code}
                   type="button"
                   onClick={() => setSearchQuery(mod.code.replace('Modifier ', ''))}
-                  className="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-xs font-bold text-slate-700 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/15 dark:bg-white/[0.04] dark:text-slate-300 dark:hover:border-[#39FF14] dark:hover:text-[#39FF14] cursor-pointer"
+                  className="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-xs font-bold text-slate-700 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/15 dark:bg-white/[0.04] dark:text-slate-300 dark:hover:border-[#14B8A6] dark:hover:text-[#14B8A6] cursor-pointer"
                 >
                   {mod.code.replace('Modifier ', '')}
                 </button>
@@ -150,7 +150,7 @@ export function ModifierGuidePage({ onStartDiagnostic }: ModifierGuidePageProps)
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
-                  className="ml-auto text-xs font-semibold text-[#0F766E] underline underline-offset-2 dark:text-[#39FF14] cursor-pointer"
+                  className="ml-auto text-xs font-semibold text-[#0F766E] underline underline-offset-2 dark:text-[#14B8A6] cursor-pointer"
                 >
                   Show All
                 </button>
@@ -182,7 +182,7 @@ export function ModifierGuidePage({ onStartDiagnostic }: ModifierGuidePageProps)
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-white/10">
-                      <span className="font-mono text-base font-extrabold text-[#0F766E] dark:text-[#39FF14] tabular-nums">
+                      <span className="font-mono text-base font-extrabold text-[#0F766E] dark:text-[#14B8A6] tabular-nums">
                         {mod.code}
                       </span>
                       <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
@@ -219,7 +219,7 @@ export function ModifierGuidePage({ onStartDiagnostic }: ModifierGuidePageProps)
             <button
               type="button"
               onClick={onStartDiagnostic}
-              className="inline-flex w-full min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
+              className="inline-flex w-full min-h-[50px] items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-6 py-3.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] shadow-sm dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
             >
               <span>Run the full diagnostic to see your specific revenue leaks →</span>
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />

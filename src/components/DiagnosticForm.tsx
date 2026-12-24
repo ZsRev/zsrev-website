@@ -93,11 +93,11 @@ export function DiagnosticForm({
       >
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute top-1/3 left-1/2 h-96 w-96 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#0F766E]/8 blur-3xl dark:bg-[#39FF14]/6"
+          className="pointer-events-none absolute top-1/3 left-1/2 h-96 w-96 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#0F766E]/8 blur-3xl dark:bg-[#14B8A6]/6"
         />
 
         <section className="relative w-full max-w-xl rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm dark:border-white/12 dark:bg-[#0B1017] dark:shadow-none sm:p-12">
-          <p className="text-xs font-semibold text-[#0F766E] dark:text-[#39FF14]">
+          <p className="text-xs font-semibold text-[#0F766E] dark:text-[#14B8A6]">
             {activePathMeta.shortLabel} Analysis · Zero PHI Collected
           </p>
 
@@ -125,7 +125,7 @@ export function DiagnosticForm({
           <div className="mt-7">
             <div className="mb-2 flex items-center justify-between text-xs text-slate-600 dark:text-slate-400">
               <span>Benchmarking &amp; synthesis</span>
-              <span className="font-mono font-semibold text-[#0F766E] dark:text-[#39FF14] tabular-nums">
+              <span className="font-mono font-semibold text-[#0F766E] dark:text-[#14B8A6] tabular-nums">
                 Step {loadingLineIndex + 1} of {RESEARCH_PROGRESS_STEPS.length}
               </span>
             </div>
@@ -137,7 +137,7 @@ export function DiagnosticForm({
               aria-valuemax={RESEARCH_PROGRESS_STEPS.length}
             >
               <div
-                className="h-full origin-left rounded-full bg-[#0F766E] transition-transform duration-300 ease-out dark:bg-[#39FF14]"
+                className="h-full origin-left rounded-full bg-[#0F766E] transition-transform duration-300 ease-out dark:bg-[#14B8A6]"
                 style={{ transform: `scaleX(${progressRatio})` }}
               />
             </div>
@@ -153,7 +153,7 @@ export function DiagnosticForm({
                       isCurrent
                         ? 'font-semibold text-slate-900 opacity-100 dark:text-white'
                         : isDone
-                          ? 'text-[#0F766E] opacity-85 dark:text-[#39FF14]'
+                          ? 'text-[#0F766E] opacity-85 dark:text-[#14B8A6]'
                           : 'text-slate-500 opacity-45 dark:text-slate-500'
                     }`}
                   >
@@ -175,12 +175,12 @@ export function DiagnosticForm({
       <main className="relative flex-1 overflow-hidden bg-slate-50 text-slate-900 dark:bg-[#070A0E] dark:text-[#F1F5F9]">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute top-0 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-[#0F766E]/8 blur-3xl dark:bg-[#39FF14]/6"
+          className="pointer-events-none absolute top-0 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-[#0F766E]/8 blur-3xl dark:bg-[#14B8A6]/6"
         />
 
         <section className="relative mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="inline-flex items-center gap-2 text-xs font-semibold text-[#0F766E] dark:text-[#39FF14]">
+            <p className="inline-flex items-center gap-2 text-xs font-semibold text-[#0F766E] dark:text-[#14B8A6]">
               <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>This diagnostic is 100% free. No credit card required.</span>
             </p>
@@ -203,11 +203,11 @@ export function DiagnosticForm({
                   key={option.id}
                   type="button"
                   onClick={() => handleChoosePath(option.id)}
-                  className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm transition-all duration-150 hover:border-[#0F766E] hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:border-white/12 dark:bg-white/[0.04] dark:shadow-none dark:hover:border-[#39FF14] dark:hover:bg-white/[0.07] dark:focus-visible:outline-[#39FF14] cursor-pointer"
+                  className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 text-left shadow-sm transition-all duration-150 hover:border-[#0F766E] hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:border-white/12 dark:bg-white/[0.04] dark:shadow-none dark:hover:border-[#14B8A6] dark:hover:bg-white/[0.07] dark:focus-visible:outline-[#14B8A6] cursor-pointer"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-3">
-                      <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-teal-700/20 bg-teal-50 text-[#0F766E] transition-colors group-hover:bg-[#0F766E] group-hover:text-white dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14] dark:group-hover:bg-[#39FF14] dark:group-hover:text-[#070A0E]">
+                      <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-teal-700/20 bg-teal-50 text-[#0F766E] transition-colors group-hover:bg-[#0F766E] group-hover:text-white dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6] dark:group-hover:bg-[#14B8A6] dark:group-hover:text-[#070A0E]">
                         <Icon className="h-5 w-5" aria-hidden="true" />
                       </div>
                       <span className="font-mono text-xs font-semibold text-slate-500 dark:text-slate-400">
@@ -224,7 +224,7 @@ export function DiagnosticForm({
                     </p>
                   </div>
 
-                  <div className="mt-6 flex items-center gap-2 border-t border-slate-200 pt-4 text-sm font-bold text-[#0F766E] dark:border-white/10 dark:text-[#39FF14]">
+                  <div className="mt-6 flex items-center gap-2 border-t border-slate-200 pt-4 text-sm font-bold text-[#0F766E] dark:border-white/10 dark:text-[#14B8A6]">
                     <span>Start {option.shortLabel} diagnostic</span>
                     <ArrowRight
                       className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
@@ -317,14 +317,14 @@ export function DiagnosticForm({
     <main className="relative flex-1 overflow-hidden bg-slate-50 text-slate-900 dark:bg-[#070A0E] dark:text-[#F1F5F9]">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-0 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-[#0F766E]/8 blur-3xl dark:bg-[#39FF14]/6"
+        className="pointer-events-none absolute top-0 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-[#0F766E]/8 blur-3xl dark:bg-[#14B8A6]/6"
       />
 
       <section className="relative mx-auto max-w-2xl px-4 py-10 sm:px-6 sm:py-14">
         {/* Path Context Header + Free Notice */}
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-4 dark:border-white/10">
           <div className="flex flex-wrap items-center gap-2 text-xs text-slate-600 dark:text-slate-300">
-            <span className="font-bold text-[#0F766E] dark:text-[#39FF14]">
+            <span className="font-bold text-[#0F766E] dark:text-[#14B8A6]">
               {pathMeta.shortLabel}
             </span>
             <span aria-hidden="true">·</span>
@@ -338,7 +338,7 @@ export function DiagnosticForm({
               setLocalError(null);
               setSelectedPath(null);
             }}
-            className="text-xs font-semibold text-slate-600 underline underline-offset-4 transition-colors hover:text-[#0F766E] dark:text-slate-400 dark:hover:text-[#39FF14] whitespace-nowrap cursor-pointer"
+            className="text-xs font-semibold text-slate-600 underline underline-offset-4 transition-colors hover:text-[#0F766E] dark:text-slate-400 dark:hover:text-[#14B8A6] whitespace-nowrap cursor-pointer"
           >
             Change focus area
           </button>
@@ -347,7 +347,7 @@ export function DiagnosticForm({
         {/* Question Progress Bar */}
         <div className="mb-6">
           <div className="flex items-center justify-between text-sm">
-            <span className="font-mono font-semibold text-[#0F766E] dark:text-[#39FF14] tabular-nums">
+            <span className="font-mono font-semibold text-[#0F766E] dark:text-[#14B8A6] tabular-nums">
               Question {safeStepIndex + 1} of {totalCount}
             </span>
             <span className="font-mono text-xs text-slate-600 dark:text-slate-400 tabular-nums">
@@ -363,7 +363,7 @@ export function DiagnosticForm({
             aria-label={`Question ${safeStepIndex + 1} of ${totalCount}`}
           >
             <div
-              className="h-full rounded-full bg-[#0F766E] dark:bg-[#39FF14] transition-transform duration-200 ease-out origin-left"
+              className="h-full rounded-full bg-[#0F766E] dark:bg-[#14B8A6] transition-transform duration-200 ease-out origin-left"
               style={{ transform: `scaleX(${progressRatio})` }}
             />
           </div>
@@ -400,7 +400,7 @@ export function DiagnosticForm({
                       value={selectedValue}
                       disabled={isSubmitting}
                       onChange={(e) => handleSelectValue(e.target.value)}
-                      className="min-h-[54px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-11 py-3.5 text-base font-medium text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#0B1017] dark:text-white dark:focus:border-[#39FF14] dark:focus:ring-[#39FF14]/25 cursor-pointer"
+                      className="min-h-[54px] w-full appearance-none rounded-xl border border-slate-300 bg-slate-50 px-4 pr-11 py-3.5 text-base font-medium text-slate-900 transition-colors focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/25 dark:border-white/15 dark:bg-[#0B1017] dark:text-white dark:focus:border-[#14B8A6] dark:focus:ring-[#14B8A6]/25 cursor-pointer"
                     >
                       <option value="">
                         {currentQuestion.placeholder || 'Select an option range...'}
@@ -428,9 +428,9 @@ export function DiagnosticForm({
                         disabled={isSubmitting}
                         onClick={() => handleSelectValue(option)}
                         aria-pressed={isSelected}
-                        className={`flex min-h-[54px] w-full items-center justify-between gap-4 rounded-xl border px-4 py-3.5 text-left text-base font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:focus-visible:outline-[#39FF14] cursor-pointer ${
+                        className={`flex min-h-[54px] w-full items-center justify-between gap-4 rounded-xl border px-4 py-3.5 text-left text-base font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:focus-visible:outline-[#14B8A6] cursor-pointer ${
                           isSelected
-                            ? 'border-[#0F766E] bg-teal-50 text-slate-900 dark:border-[#39FF14] dark:bg-[#39FF14]/12 dark:text-white'
+                            ? 'border-[#0F766E] bg-teal-50 text-slate-900 dark:border-[#14B8A6] dark:bg-[#14B8A6]/12 dark:text-white'
                             : 'border-slate-200 bg-slate-50 text-slate-800 hover:border-slate-300 hover:bg-slate-100 dark:border-white/12 dark:bg-white/[0.02] dark:text-slate-200 dark:hover:border-white/30 dark:hover:bg-white/[0.06]'
                         }`}
                       >
@@ -438,7 +438,7 @@ export function DiagnosticForm({
                         <span
                           className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border transition-colors ${
                             isSelected
-                              ? 'border-[#0F766E] bg-[#0F766E] text-white dark:border-[#39FF14] dark:bg-[#39FF14] dark:text-[#070A0E]'
+                              ? 'border-[#0F766E] bg-[#0F766E] text-white dark:border-[#14B8A6] dark:bg-[#14B8A6] dark:text-[#070A0E]'
                               : 'border-slate-400 bg-transparent dark:border-white/30'
                           }`}
                           aria-hidden="true"
@@ -482,7 +482,7 @@ export function DiagnosticForm({
               type="button"
               onClick={handleNext}
               disabled={isSubmitting}
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] disabled:cursor-wait disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] dark:focus-visible:outline-[#39FF14] whitespace-nowrap shrink-0 cursor-pointer"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] disabled:cursor-wait disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] dark:focus-visible:outline-[#14B8A6] whitespace-nowrap shrink-0 cursor-pointer"
             >
               {isLastStep ? (
                 <>

@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { ArrowRight, ChevronDown, ClipboardList, Receipt } from 'lucide-react';
 
 interface PainPointsSectionsProps {
@@ -68,7 +68,7 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="flex flex-col justify-between gap-4 border-b border-slate-200 pb-6 dark:border-white/10 sm:flex-row sm:items-end">
           <div className="max-w-2xl">
-            <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+            <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
               Industry Pain-Point Benchmarks
             </span>
             <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl text-balance">
@@ -78,7 +78,7 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
           <button
             type="button"
             onClick={onStartDiagnostic}
-            className="inline-flex w-full sm:w-auto min-h-[42px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33] cursor-pointer"
+            className="inline-flex w-full sm:w-auto min-h-[42px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
           >
             <span>Open full diagnostic report</span>
             <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -95,11 +95,11 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
               className="flex w-full items-start justify-between gap-3 sm:gap-4 text-left cursor-pointer"
             >
               <div className="flex items-start gap-3 min-w-0">
-                <div className="mt-0.5 flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                <div className="mt-0.5 flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                   <Receipt className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
                 </div>
                 <div className="min-w-0">
-                  <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+                  <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                     Section A
                   </span>
                   <h3 className="mt-0.5 font-display text-base sm:text-lg font-bold text-slate-900 dark:text-white">
@@ -138,7 +138,7 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
               <button
                 type="button"
                 onClick={onStartDiagnostic}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#39FF14] cursor-pointer text-left"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#14B8A6] cursor-pointer text-left"
               >
                 <span>Run the free diagnostic to get your full diagnostic report</span>
                 <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -155,11 +155,11 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
               className="flex w-full items-start justify-between gap-3 sm:gap-4 text-left cursor-pointer"
             >
               <div className="flex items-start gap-3 min-w-0">
-                <div className="mt-0.5 flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#39FF14]/40 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
+                <div className="mt-0.5 flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-xl border border-teal-700/25 bg-teal-50 text-[#0F766E] dark:border-[#14B8A6]/40 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
                   <ClipboardList className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden="true" />
                 </div>
                 <div className="min-w-0">
-                  <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#39FF14]">
+                  <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
                     Section B
                   </span>
                   <h3 className="mt-0.5 font-display text-base sm:text-lg font-bold text-slate-900 dark:text-white">
@@ -198,7 +198,7 @@ export function PainPointsSections({ onStartDiagnostic }: PainPointsSectionsProp
               <button
                 type="button"
                 onClick={onStartDiagnostic}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#39FF14] cursor-pointer text-left"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#14B8A6] cursor-pointer text-left"
               >
                 <span>Run the free diagnostic to get your full diagnostic report</span>
                 <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
