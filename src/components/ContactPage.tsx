@@ -34,16 +34,16 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
       {/* HERO SECTION */}
       <section className="mx-auto max-w-5xl px-4 pt-12 pb-16 sm:px-6 sm:pt-16 sm:pb-20">
         <div className="text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#39FF14]/30 bg-white/[0.04] px-3.5 py-1 text-xs font-semibold text-[#39FF14] shadow-sm backdrop-blur-md">
+          <div className="inline-flex items-center gap-2 rounded-full border border-teal-700/30 dark:border-[#39FF14]/30 bg-white/[0.04] px-3.5 py-1 text-xs font-semibold text-[#39FF14] shadow-sm backdrop-blur-md">
             <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span>Direct Access · Fast Remote Advisory</span>
           </div>
 
-          <h1 className="mt-5 font-display text-[clamp(2.25rem,4vw,3.5rem)] font-extrabold leading-[1.12] tracking-tight text-white text-balance">
+          <h1 className="mt-5 font-display text-[clamp(2.25rem,4vw,3.5rem)] font-extrabold leading-[1.12] tracking-tight text-slate-900 dark:text-white text-balance">
            Get in touch with the ZSREV team
           </h1>
 
-          <p className="mt-4 max-w-2xl mx-auto text-base leading-relaxed text-slate-300 sm:text-lg">
+          <p className="mt-4 max-w-2xl mx-auto text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
             Whether you need help with independent practice RCM, EMR triage, or custom workflow optimization, reach out directly.
           </p>
 
@@ -55,7 +55,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
         {/* DIRECT WHATSAPP & CONTACT CARDS */}
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
           {/* WhatsApp Card */}
-          <div className="flex flex-col justify-between rounded-2xl border border-[#39FF14]/30 bg-white dark:bg-[#0B1017] p-6 shadow-lg shadow-[#39FF14]/5 sm:p-7">
+          <div className="flex flex-col justify-between rounded-2xl border border-teal-700/30 dark:border-[#39FF14]/30 bg-white dark:bg-[#0B1017] p-6 shadow-lg shadow-[#39FF14]/5 sm:p-7">
             <div>
               <div className="flex items-center gap-3">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#25D366]/20 text-[#25D366]">
@@ -63,10 +63,10 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                 </div>
                 <div>
                   <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">Instant WhatsApp</h3>
-                  <p className="text-xs text-slate-400">Fastest response for US clients</p>
+                  <p className="text-xs text-slate-600 dark:text-slate-400">Fastest response for US clients</p>
                 </div>
               </div>
-              <p className="mt-4 text-sm text-slate-300 leading-relaxed">
+              <p className="mt-4 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 Connect instantly with the ZSREV team via WhatsApp for direct operational inquiries and urgent questions
               </p>
             </div>
@@ -76,7 +76,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackEvent('whatsapp_click', { location: 'contact_page' })}
-                className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl bg-[#25D366] px-4 py-3 text-sm font-bold text-slate-950 transition-colors hover:bg-[#20ba5a] shadow-md cursor-pointer"
+                className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl bg-[#15803D] px-4 py-3 text-sm font-bold text-white transition-colors hover:bg-[#166534] shadow-md cursor-pointer"
               >
                 <MessageSquare className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>Chat with the team on WhatsApp</span>
@@ -93,10 +93,10 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                 </div>
                 <div>
                   <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">Direct Email</h3>
-                  <p className="text-xs text-slate-400">Secure inbox monitoring</p>
+                  <p className="text-xs text-slate-600 dark:text-slate-400">Secure inbox monitoring</p>
                 </div>
               </div>
-              <p className="mt-4 text-sm text-slate-300 leading-relaxed">
+              <p className="mt-4 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 Send formal inquiries or documentation reviews directly to our primary operational inbox.
               </p>
             </div>
@@ -120,10 +120,10 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                 </div>
                 <div>
                   <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">Schedule Call</h3>
-                  <p className="text-xs text-slate-400">15-Minute Consultation</p>
+                  <p className="text-xs text-slate-600 dark:text-slate-400">15-Minute Consultation</p>
                 </div>
               </div>
-              <p className="mt-4 text-sm text-slate-300 leading-relaxed">
+              <p className="mt-4 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 Book a direct 1-on-1 video call on Calendly to review your practice setup and denial reports.
               </p>
             </div>
@@ -166,7 +166,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                   setEmail('');
                   setMessage('');
                 }}
-                className="mt-5 inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/[0.06] px-4 py-2 text-xs font-bold text-white hover:bg-white/[0.1]"
+                className="mt-5 inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/[0.06] px-4 py-2 text-xs font-bold text-slate-900 dark:text-white hover:bg-white/[0.1]"
               >
                 Send Another Message
               </button>
@@ -185,7 +185,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="e.g. Dr. Sarah Jenkins"
-                    className="mt-2 min-h-[48px] w-full rounded-xl border border-white/25 bg-[#070A0E] px-4 text-sm text-white placeholder:text-slate-500 focus:border-[#39FF14] focus:outline-none focus:ring-2 focus:ring-[#39FF14]/25"
+                    className="mt-2 min-h-[48px] w-full rounded-xl border border-slate-300 bg-slate-50 dark:border-white/25 dark:bg-[#070A0E] px-4 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:border-[#39FF14] focus:outline-none focus:ring-2 focus:ring-[#39FF14]/25"
                   />
                 </div>
 
@@ -200,7 +200,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="e.g. sjenkins@clinic.com"
-                    className="mt-2 min-h-[48px] w-full rounded-xl border border-white/25 bg-[#070A0E] px-4 text-sm text-white placeholder:text-slate-500 focus:border-[#39FF14] focus:outline-none focus:ring-2 focus:ring-[#39FF14]/25"
+                    className="mt-2 min-h-[48px] w-full rounded-xl border border-slate-300 bg-slate-50 dark:border-white/25 dark:bg-[#070A0E] px-4 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:border-[#39FF14] focus:outline-none focus:ring-2 focus:ring-[#39FF14]/25"
                   />
                 </div>
               </div>
@@ -216,7 +216,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="Describe your practice struggle, billing lag, or EHR questions..."
-                  className="mt-2 w-full rounded-xl border border-white/25 bg-[#070A0E] p-4 text-sm text-white placeholder:text-slate-500 focus:border-[#39FF14] focus:outline-none focus:ring-2 focus:ring-[#39FF14]/25"
+                  className="mt-2 w-full rounded-xl border border-slate-300 bg-slate-50 dark:border-white/25 dark:bg-[#070A0E] p-4 text-sm text-slate-900 dark:text-white placeholder:text-slate-500 focus:border-[#39FF14] focus:outline-none focus:ring-2 focus:ring-[#39FF14]/25"
                 />
               </div>
 
@@ -235,11 +235,11 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
         </div>
 
         {/* BOTTOM DIAGNOSTIC PROMPT */}
-        <div className="mt-12 rounded-2xl border border-teal-700/30 bg-teal-950/20 p-8 text-center sm:p-10">
-          <h2 className="font-display text-xl font-bold text-white sm:text-2xl">
+        <div className="mt-12 rounded-2xl border border-teal-700/30 bg-teal-50/70 dark:bg-teal-950/20 p-8 text-center sm:p-10">
+          <h2 className="font-display text-xl font-bold text-slate-900 dark:text-white sm:text-2xl">
             Want an instant automated breakdown before we chat?
           </h2>
-          <p className="mt-2 text-sm text-slate-300 max-w-xl mx-auto">
+          <p className="mt-2 text-sm text-slate-600 dark:text-slate-300 max-w-xl mx-auto">
             Run our 2-minute vendor-neutral diagnostic tool to generate your practice risk score and PDF report instantly.
           </p>
           <div className="mt-6">

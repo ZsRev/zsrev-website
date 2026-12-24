@@ -30,3 +30,6 @@
     scroll-behavior: auto;
   }
 }
+
+::selection { background-color: #0F766E; color: #FFFFFF; }
+html.dark ::selection { background-color: #39FF14; color: #070A0E; }
