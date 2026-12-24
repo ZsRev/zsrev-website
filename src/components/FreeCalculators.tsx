@@ -96,7 +96,7 @@ export function FreeCalculators({
           </p>
         </div>
 
-        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 md:grid-cols-2">
           {/* Tool 1: Cost Benchmarking Calculator */}
           <article className="flex flex-col justify-between rounded-2xl border border-teal-700/25 bg-white p-6 shadow-sm dark:border-[#39FF14]/30 dark:bg-white/[0.04] sm:p-7">
             <div>
@@ -144,7 +144,7 @@ export function FreeCalculators({
                 }}
                 className="inline-flex w-full min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-4 py-2.5 text-center text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] dark:bg-[#39FF14] dark:text-[#070A0E] dark:hover:bg-[#52FF33]"
               >
-                <span>Launch Cost Benchmarking ?</span>
+                <span>Launch Cost Benchmarking →</span>
               </a>
             </div>
           </article>
