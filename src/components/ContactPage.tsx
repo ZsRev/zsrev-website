@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { Mail, MessageSquare, Send, CheckCircle2, ShieldCheck, Calendar, ArrowRight } from 'lucide-react';
 import { CALENDLY_URL } from '../data/questions';
 import { trackEvent } from '../lib/analytics';
@@ -62,7 +62,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                   <MessageSquare className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <div>
-                  <h3 className="font-display text-lg font-bold text-white">Instant WhatsApp</h3>
+                  <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">Instant WhatsApp</h3>
                   <p className="text-xs text-slate-400">Fastest response for US clients</p>
                 </div>
               </div>
@@ -92,7 +92,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                   <Mail className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <div>
-                  <h3 className="font-display text-lg font-bold text-white">Direct Email</h3>
+                  <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">Direct Email</h3>
                   <p className="text-xs text-slate-400">Secure inbox monitoring</p>
                 </div>
               </div>
@@ -119,7 +119,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                   <Calendar className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <div>
-                  <h3 className="font-display text-lg font-bold text-white">Schedule Call</h3>
+                  <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">Schedule Call</h3>
                   <p className="text-xs text-slate-400">15-Minute Consultation</p>
                 </div>
               </div>
@@ -145,8 +145,8 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
         {/* CONTACT FORM & INFO SECTION */}
         <div className="mt-12 rounded-2xl border border-slate-200 dark:border-white/12 bg-white dark:bg-[#0B1017] p-8 shadow-xl sm:p-10">
           <div className="max-w-xl">
-            <h2 className="font-display text-2xl font-bold text-white">Send a Direct Message</h2>
-            <p className="mt-2 text-sm text-slate-300">
+            <h2 className="font-display text-2xl font-bold text-slate-900 dark:text-white">Send a Direct Message</h2>
+            <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
               Fill out the form below and we will route your inquiry directly to <span className="text-[#39FF14] font-semibold">emrpulse.us@gmail.com</span>.
             </p>
           </div>
@@ -154,8 +154,8 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
           {isSubmitted ? (
             <div className="mt-8 rounded-xl border border-[#39FF14]/35 bg-[#39FF14]/10 p-6 text-center">
               <CheckCircle2 className="mx-auto h-10 w-10 text-[#39FF14]" aria-hidden="true" />
-              <h3 className="mt-3 font-display text-lg font-bold text-white">Message Sent Successfully!</h3>
-              <p className="mt-1 text-sm text-slate-300">
+              <h3 className="mt-3 font-display text-lg font-bold text-slate-900 dark:text-white">Message Sent Successfully!</h3>
+              <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
                 Thank you, {name}. Your inquiry has been sent to Mr. Ali. We will respond within 24 hours.
               </p>
               <button
@@ -175,7 +175,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
             <form onSubmit={handleSubmit} className="mt-8 space-y-6">
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="contact-name" className="block text-xs font-bold uppercase tracking-wider text-slate-300">
+                  <label htmlFor="contact-name" className="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">
                     Your Name
                   </label>
                   <input
@@ -190,7 +190,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
                 </div>
 
                 <div>
-                  <label htmlFor="contact-email" className="block text-xs font-bold uppercase tracking-wider text-slate-300">
+                  <label htmlFor="contact-email" className="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">
                     Your Email Address
                   </label>
                   <input
@@ -206,7 +206,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
               </div>
 
               <div>
-                <label htmlFor="contact-message" className="block text-xs font-bold uppercase tracking-wider text-slate-300">
+                <label htmlFor="contact-message" className="block text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">
                   Message / Practice Inquiry
                 </label>
                 <textarea
