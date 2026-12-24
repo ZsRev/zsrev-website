@@ -32,8 +32,8 @@ export const LandingView = ({
     <main className="flex-1 bg-slate-50 text-slate-900 dark:bg-[#070A0E] dark:text-[#F1F5F9]">
       {/* HERO + RIGHT-SIDE PREMIUM CALCULATOR SPLIT */}
       <section className="relative overflow-hidden mx-auto max-w-6xl px-4 pt-10 pb-12 sm:px-6 sm:pt-14 sm:pb-16">
-        <div className="relative grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-10">
-          <div className="flex flex-col justify-center lg:col-span-6">
+        <div className="relative max-w-3xl">
+          <div className="flex flex-col justify-center">
             <span className="inline-flex w-fit items-center rounded-md border border-teal-700/20 bg-teal-50 px-2.5 py-1 text-xs font-bold text-[#0F766E] dark:border-[#39FF14]/30 dark:bg-[#39FF14]/10 dark:text-[#39FF14]">
               ZSREV Resolution · 4.5 hrs/wk saved
             </span>
@@ -63,11 +63,13 @@ export const LandingView = ({
               <ShieldCheck className="h-4 w-4 text-[#0F766E] dark:text-[#39FF14]" />
               <span>Zero PHI · Handled under signed BAA · No EMR migration required</span>
             </div>
-          </div>
+          </div>        </div>
+      </section>
 
-          {/* Right-side interactive calculators */}
-          <div id="free-tools" className="scroll-mt-24 w-full lg:col-span-6">
-            <FreeCalculators
+      {/* FREE CALCULATORS (FULL WIDTH) */}
+      <section id="free-tools" className="scroll-mt-24 border-t border-slate-200 bg-slate-50 py-12 dark:border-white/10 dark:bg-[#070A0E] sm:py-16">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <FreeCalculators
               onStartDiagnostic={handleClaimPA}
               onNavigateBenchmark={onNavigateBenchmark}
               onNavigateDenialCheck={onNavigateDenialCheck}
@@ -77,7 +79,6 @@ export const LandingView = ({
               onNavigateModifierGuide={onNavigateModifierGuide}
               onNavigateTimelyFiling={onNavigateTimelyFiling}
             />
-          </div>
         </div>
       </section>
 
