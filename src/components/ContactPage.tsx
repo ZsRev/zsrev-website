@@ -102,11 +102,11 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
             </div>
             <div className="mt-6">
               <a
-                href="mailto:emrpulse.us@gmail.com"
+                href="mailto:contact@zsrev.com"
                 className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-100 px-4 py-3 text-sm font-bold text-slate-900 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/20 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#39FF14] dark:hover:text-[#39FF14]"
               >
                 <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
-                <span>emrpulse.us@gmail.com</span>
+                <span>contact@zsrev.com</span>
               </a>
             </div>
           </div>
@@ -147,7 +147,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
           <div className="max-w-xl">
             <h2 className="font-display text-2xl font-bold text-slate-900 dark:text-white">Send a Direct Message</h2>
             <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
-              Fill out the form below and we will route your inquiry directly to <span className="text-[#39FF14] font-semibold">emrpulse.us@gmail.com</span>.
+              Fill out the form below and we will route your inquiry directly to <span className="text-[#0F766E] font-semibold dark:text-[#39FF14]">contact@zsrev.com</span>.
             </p>
           </div>
 
