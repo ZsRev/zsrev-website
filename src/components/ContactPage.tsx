@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { Mail, MessageSquare, Send, CheckCircle2, ShieldCheck, Calendar, ArrowRight } from 'lucide-react';
 import { CALENDLY_URL } from '../data/questions';
 import { trackEvent } from '../lib/analytics';
@@ -30,7 +30,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
   };
 
   return (
-    <main className="flex-1 bg-slate-950 text-slate-100">
+    <main className="flex-1 bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       {/* HERO SECTION */}
       <section className="mx-auto max-w-5xl px-4 pt-12 pb-16 sm:px-6 sm:pt-16 sm:pb-20">
         <div className="text-center">
@@ -55,7 +55,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
         {/* DIRECT WHATSAPP & CONTACT CARDS */}
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
           {/* WhatsApp Card */}
-          <div className="flex flex-col justify-between rounded-2xl border border-[#39FF14]/30 bg-[#0B1017] p-6 shadow-lg shadow-[#39FF14]/5 sm:p-7">
+          <div className="flex flex-col justify-between rounded-2xl border border-[#39FF14]/30 bg-white dark:bg-[#0B1017] p-6 shadow-lg shadow-[#39FF14]/5 sm:p-7">
             <div>
               <div className="flex items-center gap-3">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#25D366]/20 text-[#25D366]">
@@ -85,7 +85,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
           </div>
 
           {/* Email Card */}
-          <div className="flex flex-col justify-between rounded-2xl border border-white/12 bg-[#0B1017] p-6 shadow-sm sm:p-7">
+          <div className="flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-white/12 bg-white dark:bg-[#0B1017] p-6 shadow-sm sm:p-7">
             <div>
               <div className="flex items-center gap-3">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-teal-700/30 bg-[#0F766E]/20 text-[#39FF14]">
@@ -103,7 +103,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
             <div className="mt-6">
               <a
                 href="mailto:emrpulse.us@gmail.com"
-                className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/[0.05] px-4 py-3 text-sm font-bold text-white transition-colors hover:border-[#39FF14] hover:text-[#39FF14]"
+                className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-100 px-4 py-3 text-sm font-bold text-slate-900 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/20 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#39FF14] dark:hover:text-[#39FF14]"
               >
                 <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>emrpulse.us@gmail.com</span>
@@ -112,7 +112,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
           </div>
 
           {/* Calendly Demo Card */}
-          <div className="flex flex-col justify-between rounded-2xl border border-white/12 bg-[#0B1017] p-6 shadow-sm sm:p-7">
+          <div className="flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-white/12 bg-white dark:bg-[#0B1017] p-6 shadow-sm sm:p-7">
             <div>
               <div className="flex items-center gap-3">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-teal-700/30 bg-[#0F766E]/20 text-[#39FF14]">
@@ -143,7 +143,7 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
         </div>
 
         {/* CONTACT FORM & INFO SECTION */}
-        <div className="mt-12 rounded-2xl border border-white/12 bg-[#0B1017] p-8 shadow-xl sm:p-10">
+        <div className="mt-12 rounded-2xl border border-slate-200 dark:border-white/12 bg-white dark:bg-[#0B1017] p-8 shadow-xl sm:p-10">
           <div className="max-w-xl">
             <h2 className="font-display text-2xl font-bold text-white">Send a Direct Message</h2>
             <p className="mt-2 text-sm text-slate-300">
