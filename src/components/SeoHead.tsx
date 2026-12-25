@@ -25,7 +25,7 @@ interface SeoConfig {
 
 const SITE_NAME = 'ZSRev';
 const DEFAULT_ORIGIN =
-  'https://zsrev.com';
+  'https://www.zsrev.com';
 
 export const SEO_ROUTES: Record<SeoRouteKey, SeoConfig> = {
   home: {
@@ -91,7 +91,7 @@ export const SEO_ROUTES: Record<SeoRouteKey, SeoConfig> = {
   about: {
     title: 'About ZSRev | EMR & RCM Consulting',
     description:
-      'ZSRev EMR & RCM consulting for independent practices for independent medical practices before signing an EHR contract.',
+      'ZSRev EMR & RCM consulting for independent medical practices before signing an EHR contract.',
     path: '/about',
   },
   'cybersecurity-resources': {
@@ -122,9 +122,7 @@ interface SeoHeadProps {
 export function SeoHead({ route }: SeoHeadProps) {
   const config = SEO_ROUTES[route];
   const origin =
-    typeof window !== 'undefined' && window.location.origin
-      ? window.location.origin
-      : DEFAULT_ORIGIN;
+    DEFAULT_ORIGIN;
   const canonicalUrl = `${origin}${config.path}`;
   const ogImageUrl = `${origin}/og-image.jpg`;
 
