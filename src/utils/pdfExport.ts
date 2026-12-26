@@ -407,7 +407,7 @@ export function buildDiagnosticPdfDocument(
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(8);
   doc.setTextColor(15, 118, 110);
-  doc.text('Book a free 15-minute consultation with Mr. Ali →', pageWidth / 2, y + 26, {
+  doc.text('Book a free 15-minute consultation with Mr. Ali', pageWidth / 2, y + 26, {
     align: 'center',
   });
   doc.link(margin, y, contentWidth, 36, { url: CALENDLY_URL });
