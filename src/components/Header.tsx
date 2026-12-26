@@ -45,6 +45,17 @@ export function Header({
 }: HeaderProps) {
   const isDark = theme === 'dark';
 
+  const isServicesActive = currentStep === 'services';
+  const isFreeToolsActive =
+    currentStep === 'cybersecurity' ||
+    currentStep === 'denial-check' ||
+    currentStep === 'npi-lookup' ||
+    currentStep === 'payer-directory' ||
+    currentStep === 'credentialing-checklist' ||
+    currentStep === 'modifier-guide' ||
+    currentStep === 'timely-filing';
+  const isContactActive = currentStep === 'contact';
+
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur-md dark:border-white/10 dark:bg-[#070A0E]/90">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
@@ -92,7 +103,10 @@ export function Header({
               e.preventDefault();
               onNavigateAbout();
             }}
-            className="hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            aria-current={isServicesActive ? 'page' : undefined}
+            className={`hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+              isServicesActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}
+            }`
           >
             About
           </button>
@@ -103,7 +117,10 @@ export function Header({
               e.preventDefault();
               onNavigateServices();
             }}
-            className="hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            aria-current={isServicesActive ? 'page' : undefined}
+            className={`hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+              isServicesActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}
+            }`
           >
             Our Services
           </button>
@@ -114,7 +131,10 @@ export function Header({
               e.preventDefault();
               onNavigateFreeTools();
             }}
-            className="hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            aria-current={isServicesActive ? 'page' : undefined}
+            className={`hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+              isServicesActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}
+            }`
           >
             Free Security Tools
           </button>
@@ -125,7 +145,10 @@ export function Header({
               e.preventDefault();
               onNavigateContact();
             }}
-            className="hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            aria-current={isServicesActive ? 'page' : undefined}
+            className={`hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+              isServicesActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}
+            }`
           >
             Contact
           </button>
