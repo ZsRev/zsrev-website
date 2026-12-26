@@ -102,11 +102,11 @@ export function ContactPage({ onStartDiagnostic }: ContactPageProps) {
             </div>
             <div className="mt-6">
               <a
-                href="mailto:contact@zsrev.com"
+                href="mailto:ali@zsrev.com"
                 className="inline-flex w-full min-h-[46px] items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-100 px-4 py-3 text-sm font-bold text-slate-900 transition-colors hover:border-[#0F766E] hover:text-[#0F766E] dark:border-white/20 dark:bg-white/[0.05] dark:text-white dark:hover:border-[#14B8A6] dark:hover:text-[#14B8A6]"
               >
                 <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
-                <span>contact@zsrev.com</span>
+                <span>ali@zsrev.com</span>
               </a>
             </div>
           </div>
