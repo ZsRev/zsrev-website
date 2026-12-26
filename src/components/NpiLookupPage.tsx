@@ -70,7 +70,7 @@ export function NpiLookupPage({ onStartDiagnostic }: NpiLookupPageProps) {
     setErrorMessage(null);
 
     try {
-      const response = await fetch(`/api/npi-lookup?number=${encodeURIComponent(clean)}`);
+      const response = await fetch(`https://npi.zsrev.com/?version=2.1&number=${encodeURIComponent(clean)}`);
       const data = (await response.json()) as NpiLookupResult;
 
       if (!response.ok || !data.found) {
