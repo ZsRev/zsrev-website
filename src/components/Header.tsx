@@ -44,16 +44,8 @@ export function Header({
   onNavigateContact,
 }: HeaderProps) {
   const isDark = theme === 'dark';
-
   const isServicesActive = currentStep === 'services';
-  const isFreeToolsActive =
-    currentStep === 'cybersecurity' ||
-    currentStep === 'denial-check' ||
-    currentStep === 'npi-lookup' ||
-    currentStep === 'payer-directory' ||
-    currentStep === 'credentialing-checklist' ||
-    currentStep === 'modifier-guide' ||
-    currentStep === 'timely-filing';
+  const isFreeToolsActive = currentStep === 'cybersecurity' || currentStep === 'denial-check' || currentStep === 'npi-lookup' || currentStep === 'payer-directory' || currentStep === 'credentialing-checklist' || currentStep === 'modifier-guide' || currentStep === 'timely-filing';
   const isContactActive = currentStep === 'contact';
 
   return (
@@ -103,10 +95,7 @@ export function Header({
               e.preventDefault();
               onNavigateAbout();
             }}
-            aria-current={isServicesActive ? 'page' : undefined}
-            className={`hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-              isServicesActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}
-            }`
+            className="hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             About
           </button>
@@ -117,10 +106,7 @@ export function Header({
               e.preventDefault();
               onNavigateServices();
             }}
-            aria-current={isServicesActive ? 'page' : undefined}
-            className={`hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-              isServicesActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}
-            }`
+            aria-current={isServicesActive ? 'page' : undefined} className={"hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer" + (isServicesActive ? " text-[#0F766E] dark:text-[#14B8A6] font-semibold" : "")}
           >
             Our Services
           </button>
@@ -131,10 +117,7 @@ export function Header({
               e.preventDefault();
               onNavigateFreeTools();
             }}
-            aria-current={isServicesActive ? 'page' : undefined}
-            className={`hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-              isServicesActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}
-            }`
+            aria-current={isFreeToolsActive ? 'page' : undefined} className={"hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer" + (isFreeToolsActive ? " text-[#0F766E] dark:text-[#14B8A6] font-semibold" : "")}
           >
             Free Security Tools
           </button>
@@ -145,10 +128,7 @@ export function Header({
               e.preventDefault();
               onNavigateContact();
             }}
-            aria-current={isServicesActive ? 'page' : undefined}
-            className={`hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-              isServicesActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}
-            }`
+            aria-current={isContactActive ? 'page' : undefined} className={"hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer" + (isContactActive ? " text-[#0F766E] dark:text-[#14B8A6] font-semibold" : "")}
           >
             Contact
           </button>
