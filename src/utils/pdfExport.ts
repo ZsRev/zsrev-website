@@ -103,7 +103,7 @@ export function buildDiagnosticPdfDocument(
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(8);
       doc.setTextColor(15, 118, 110);
-      doc.text('Book a call with Mr. Ali →', pageWidth - margin, 52, { align: 'right' });
+      doc.text('Book a call with Mr. Ali', pageWidth - margin, 52, { align: 'right' });
       doc.link(pageWidth - margin - 120, 42, 120, 14, { url: CALENDLY_URL });
 
       doc.setDrawColor(229, 231, 235);
