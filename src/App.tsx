@@ -45,7 +45,7 @@ export type ThemeMode = 'light' | 'dark';
 
 const THEME_STORAGE_KEY = 'zsrev-theme';
 const DIAGNOSTIC_API_URL =
-  'https://summer-surf-7657zsrev-diagnostic-proxy.zahidshah343.workers.dev/api/diagnostic';
+  'https://zsrev-diagnostic.zahidshah343.workers.dev';
 
 function resolvePathState(pathname: string): { step: AppStep; seoRoute: SeoRouteKey } {
   const normalized = pathname.replace(/\/+$/, '') || '/';
