@@ -22,7 +22,7 @@ export function buildDiagnosticPdfDocument(
   reportIdOverride?: string,
   _theme: 'light' | 'dark' = 'dark'
 ): { doc: jsPDF; reportId: string; fileName: string } {
-  // Strict 2-Page Print-Friendly Layout (Clean White Background, EMR Pulse Teal #0F766E, Dark Gray #1F2937 Text)
+  // Strict 2-Page Print-Friendly Layout (Clean White Background, ZSRev Teal #0F766E, Dark Gray #1F2937 Text)
   const doc = new jsPDF({
     orientation: 'portrait',
     unit: 'pt',
@@ -66,10 +66,10 @@ export function buildDiagnosticPdfDocument(
   const riskBars = computeRiskBreakdownBars(answers);
   const impactNarrative = buildRevenueImpactNarrative(answers);
   const vendorCategories = VENDOR_CATEGORY_SOLUTIONS[answers.strugglePath];
-  const emrPulseRecommendation = buildEmrPulseRecommendation(answers, report);
+  const zsrevRecommendation = buildEmrPulseRecommendation(answers, report);
 
   const LEGAL_DISCLAIMER_TEXT =
-    'Legal Disclaimer: This EMR Pulse diagnostic report is an operational assessment based on provided inputs. For informational/advisory purposes only; does not constitute financial guarantees. © 2026 EMR Pulse. All rights reserved.';
+    'Legal Disclaimer: This ZSRev diagnostic report is an operational assessment based on provided inputs. For informational/advisory purposes only; does not constitute financial guarantees. © 2026 ZSRev. All rights reserved.';
 
   const drawPageHeader = (isFirstPage: boolean) => {
     // Clean White background
@@ -80,7 +80,7 @@ export function buildDiagnosticPdfDocument(
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(52);
     doc.setTextColor(243, 244, 246); // light gray watermark
-    doc.text('EMR PULSE', pageWidth / 2, pageHeight / 2, { align: 'center', angle: 35 });
+    doc.text('ZSREV', pageWidth / 2, pageHeight / 2, { align: 'center', angle: 35 });
 
     if (isFirstPage) {
       doc.setFont('helvetica', 'bold');
@@ -91,7 +91,7 @@ export function buildDiagnosticPdfDocument(
       // Report ID & Timestamp neatly aligned at top right
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(8.5);
-      doc.setTextColor(15, 118, 110); // EMR Pulse Teal #0F766E
+      doc.setTextColor(15, 118, 110); // ZSRev Teal #0F766E
       doc.text(`Report ID: ${reportId}`, pageWidth - margin, 28, { align: 'right' });
 
       doc.setFont('helvetica', 'normal');
@@ -118,7 +118,7 @@ export function buildDiagnosticPdfDocument(
     doc.setFontSize(7.5);
     doc.setTextColor(107, 114, 128);
     doc.text(
-      `EMR PULSE REPORT  |  ${pathMeta.shortLabel.toUpperCase()}  |  ${reportId}`,
+      `ZSREV REPORT  |  ${pathMeta.shortLabel.toUpperCase()}  |  ${reportId}`,
       margin,
       21
     );
@@ -379,14 +379,14 @@ export function buildDiagnosticPdfDocument(
   y += VENDOR_PRICING_TABLE.length * pRowH + 8;
 
   // =========================================================================
-  // EMR Pulse Recommendations & Final CTA (Strict 2 page fit)
+  // ZSRev Recommendations & Final CTA (Strict 2 page fit)
   // =========================================================================
-  drawSectionHeading('EMR Pulse Recommendations');
-  drawParagraph(emrPulseRecommendation.engagementTitle, 8.5, [31, 41, 55], 1.35);
+  drawSectionHeading('ZSRev Recommendations');
+  drawParagraph(zsrevRecommendation.engagementTitle, 8.5, [31, 41, 55], 1.35);
   y += 3;
-  drawParagraph(emrPulseRecommendation.tailoredSummary, 7.8, [75, 85, 99], 1.35);
+  drawParagraph(zsrevRecommendation.tailoredSummary, 7.8, [75, 85, 99], 1.35);
   y += 3;
-  drawParagraph(`Pricing Estimate: ${emrPulseRecommendation.approxPricingRange} (${emrPulseRecommendation.pricingStructure})`, 8, [15, 118, 110], 1.35);
+  drawParagraph(`Pricing Estimate: ${zsrevRecommendation.approxPricingRange} (${zsrevRecommendation.pricingStructure})`, 8, [15, 118, 110], 1.35);
   y += 3;
   drawParagraph(`Note: Pricing is approximate based on practice size and scope. Final quotes may vary.`, 7, [180, 83, 9], 1.35);
   y += 6;

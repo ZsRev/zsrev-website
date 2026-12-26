@@ -125,7 +125,7 @@ export function CybersecurityPage({ onGoHome, onStartDiagnostic }: Cybersecurity
 
           <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-5 dark:border-white/10">
             <p className="text-xs text-slate-600 dark:text-slate-400">
-              EMR Pulse never collects patient data (PHI) or clinical network credentials.
+              ZSRev never collects patient data (PHI) or clinical network credentials.
             </p>
             <button
               type="button"

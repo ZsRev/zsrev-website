@@ -31,8 +31,8 @@ export function ConfirmEmailModal({
   const senderDisplayName = connectedDisplayName?.trim() || 'Google Workspace Account';
 
   const greetingRole = recipientRole || 'there';
-  const subject = 'Your EMR Pulse Diagnostic Report & Next Steps';
-  const bodyPreview = `Hi ${greetingRole}, thank you for using EMR Pulse. Attached is your personalized diagnostic report. If you want to save weeks of vendor research and get priority pricing, book a free 15-min call with me here: ${CALENDLY_URL}`;
+  const subject = 'Your ZSRev Diagnostic Report & Next Steps';
+  const bodyPreview = `Hi ${greetingRole}, thank you for using ZSRev. Attached is your personalized diagnostic report. If you want to save weeks of vendor research and get priority pricing, book a free 15-min call with me here: ${CALENDLY_URL}`;
 
   return (
     <div

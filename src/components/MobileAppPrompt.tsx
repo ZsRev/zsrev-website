@@ -96,7 +96,7 @@ export function MobileAppPrompt() {
               className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#0F766E] px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#0D5F59] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E] dark:bg-[#14B8A6] dark:text-[#070A0E] dark:hover:bg-[#14B8A6] cursor-pointer"
             >
               <Smartphone className="h-4 w-4 shrink-0" aria-hidden="true" />
-              <span>Add EMR Pulse to Home Screen</span>
+              <span>Add ZSRev to Home Screen</span>
             </button>
           ) : null}
 
@@ -124,7 +124,7 @@ export function MobileAppPrompt() {
                 />
                 <span>
                   You&apos;re on the list! We&apos;ll notify{' '}
-                  <span className="font-semibold">{submittedEmail}</span> when the EMR Pulse
+                  <span className="font-semibold">{submittedEmail}</span> when the ZSRev
                   mobile app launches.
                 </span>
               </div>
@@ -134,7 +134,7 @@ export function MobileAppPrompt() {
                   htmlFor="mobile-notify-email"
                   className="block text-xs font-semibold text-slate-700 dark:text-slate-300"
                 >
-                  Get notified when the EMR Pulse mobile app launches (No PHI)
+                  Get notified when the ZSRev mobile app launches (No PHI)
                 </label>
                 <div className="flex flex-col gap-2 sm:flex-row">
                   <input

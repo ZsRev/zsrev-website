@@ -267,7 +267,7 @@ export function CostBenchmarkPage({
         <div className="flex flex-col items-center text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-teal-700/25 bg-white/80 px-3.5 py-1 text-xs font-semibold text-[#0F766E] shadow-sm backdrop-blur-md dark:border-[#14B8A6]/30 dark:bg-white/[0.04] dark:text-[#14B8A6]">
             <BarChart3 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            <span>EMR Pulse Free Tool · 2026 Fee Schedule &amp; Cost Benchmarking</span>
+            <span>ZSRev Free Tool · 2026 Fee Schedule &amp; Cost Benchmarking</span>
           </div>
 
           <h1 className="mt-5 font-display text-[clamp(2.25rem,4vw,3.6rem)] font-extrabold leading-[1.12] tracking-tight text-slate-900 dark:text-white text-balance max-w-4xl">
@@ -582,7 +582,7 @@ export function CostBenchmarkPage({
         </div>
       )}
 
-      {/* BOTTOM CTA: STANDARDIZED EMR PULSE DIAGNOSTIC REDIRECT */}
+      {/* BOTTOM CTA: STANDARDIZED ZSREV DIAGNOSTIC REDIRECT */}
       <section className="mx-auto max-w-5xl px-4 pb-16 sm:px-6">
         <div className="flex flex-col items-center justify-between gap-6 rounded-2xl border border-teal-700/25 bg-white p-8 text-center shadow-sm dark:border-[#14B8A6]/30 dark:bg-[#0A192F] dark:shadow-none sm:flex-row sm:text-left sm:p-10">
           <div className="max-w-2xl">

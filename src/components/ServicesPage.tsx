@@ -65,13 +65,13 @@ export function ServicesPage({ onStartDiagnostic, onGoHome }: ServicesPageProps)
         <div className="mt-6 grid grid-cols-1 items-stretch gap-8 border-b border-slate-200 pb-12 dark:border-white/10 lg:grid-cols-12">
           <div className="lg:col-span-8">
             <p className="font-mono text-xs font-bold tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
-              EMR PULSE ADVISORY SERVICES
+              ZSREV ADVISORY SERVICES
             </p>
             <h1 className="mt-3 font-display text-[clamp(2rem,3.6vw,3.1rem)] font-extrabold leading-[1.12] tracking-tight text-slate-900 dark:text-white text-balance">
               Practical healthcare IT and RCM advisory built for independent practices.
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-700 dark:text-slate-300 sm:text-lg">
-              Led by Syed Zahid Ali (Mr. Ali), EMR Pulse helps medical practices resolve denial
+              Led by Syed Zahid Ali (Mr. Ali), ZSRev helps medical practices resolve denial
               leakage, prior-authorization drag, and EHR workflow bottlenecks—with zero vendor
               affiliations and conservative, evidence-based projections.
             </p>

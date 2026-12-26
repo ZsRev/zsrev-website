@@ -201,7 +201,7 @@ export function ReportView({
   const riskBars = computeRiskBreakdownBars(answers);
   const benchmarkBars = computeBenchmarkComparison(answers);
   const impactNarrative = buildRevenueImpactNarrative(answers);
-  const emrPulseRecommendation = buildEmrPulseRecommendation(answers, report);
+  const zsrevRecommendation = buildEmrPulseRecommendation(answers, report);
   const safeTopRisks = Array.isArray(report.topRisks) ? report.topRisks : [];
 
   const parsedDate = Date.parse(report.generatedAt);
@@ -735,7 +735,7 @@ export function ReportView({
             </div>
           </section>
 
-          {/* SECTION 4: EMR Pulse Recommendations (Directly before PDF/Email/Call footer) */}
+          {/* SECTION 4: ZSRev Recommendations (Directly before PDF/Email/Call footer) */}
           <section aria-labelledby="section-emr-pulse-recommendations" className="py-8">
             <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
               <div>
@@ -743,7 +743,7 @@ export function ReportView({
                   id="section-emr-pulse-recommendations"
                   className="font-display text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white"
                 >
-                  EMR Pulse Recommendations
+                  ZSRev Recommendations
                 </h2>
                 <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
                   Recommended advisory scope and estimated budget based on your specific inputs.
@@ -755,7 +755,7 @@ export function ReportView({
                 onClick={onNavigateServices}
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] hover:underline dark:text-[#14B8A6] whitespace-nowrap shrink-0 cursor-pointer"
               >
-                <span>See how EMR Pulse can solve this specific issue</span>
+                <span>See how ZSRev can solve this specific issue</span>
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
             </div>
@@ -764,14 +764,14 @@ export function ReportView({
               {/* Tailored Action Plan */}
               <div className="rounded-xl border border-slate-200 bg-slate-50 p-5 dark:border-white/10 dark:bg-white/[0.02] lg:col-span-7">
                 <h3 className="font-display text-lg font-bold text-slate-900 dark:text-white">
-                  {emrPulseRecommendation.engagementTitle}
+                  {zsrevRecommendation.engagementTitle}
                 </h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                  {emrPulseRecommendation.tailoredSummary}
+                  {zsrevRecommendation.tailoredSummary}
                 </p>
 
                 <ul className="mt-4 space-y-2">
-                  {emrPulseRecommendation.actionItems.map((item) => (
+                  {zsrevRecommendation.actionItems.map((item) => (
                     <li
                       key={item}
                       className="flex items-start gap-2.5 text-xs leading-relaxed text-slate-700 dark:text-slate-300 sm:text-sm"
@@ -793,15 +793,15 @@ export function ReportView({
                     Approximate Advisory Pricing
                   </span>
                   <p className="mt-2 font-display text-3xl font-extrabold text-slate-900 dark:text-white tabular-nums">
-                    {emrPulseRecommendation.approxPricingRange}
+                    {zsrevRecommendation.approxPricingRange}
                   </p>
                   <p className="mt-1 text-xs font-medium text-slate-700 dark:text-slate-200">
-                    {emrPulseRecommendation.pricingStructure}
+                    {zsrevRecommendation.pricingStructure}
                   </p>
                   <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
                     Calibrated for:{' '}
                     <span className="font-semibold text-slate-900 dark:text-white">
-                      {emrPulseRecommendation.practiceScaleLabel}
+                      {zsrevRecommendation.practiceScaleLabel}
                     </span>
                   </p>
                 </div>
@@ -815,7 +815,7 @@ export function ReportView({
                     className="mt-0.5 h-4 w-4 shrink-0 text-amber-700 dark:text-amber-300"
                     aria-hidden="true"
                   />
-                  <span>{emrPulseRecommendation.disclaimerText}</span>
+                  <span>{zsrevRecommendation.disclaimerText}</span>
                 </div>
               </div>
             </div>
@@ -1006,7 +1006,7 @@ export function ReportView({
             />
             <span>
               Confidentiality &amp; Compliance Notice: This report is vendor-neutral and intended
-              for operational evaluation only. EMR Pulse does not collect, process, or store
+              for operational evaluation only. ZSRev does not collect, process, or store
               Protected Health Information (PHI). Always ensure any third-party vendors you engage
               are fully HIPAA-compliant.
             </span>

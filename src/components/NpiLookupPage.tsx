@@ -98,7 +98,7 @@ export function NpiLookupPage({ onStartDiagnostic }: NpiLookupPageProps) {
       <section className="mx-auto max-w-5xl px-4 pt-10 pb-10 sm:px-6 sm:pt-14 sm:pb-12">
         <div className="flex flex-col items-center text-center">
           <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E] dark:text-[#14B8A6]">
-            EMR Pulse Free Tool · Live CMS NPPES Registry v2.1
+            ZSRev Free Tool · Live CMS NPPES Registry v2.1
           </p>
 
           <h1 className="mt-4 font-display text-[clamp(2rem,4vw,3.2rem)] font-extrabold leading-[1.12] tracking-tight text-slate-900 dark:text-white text-balance max-w-3xl">

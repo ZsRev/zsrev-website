@@ -309,7 +309,7 @@ export const VENDOR_CATEGORY_SOLUTIONS: Record<
     },
     {
       category: 'Vendor-Neutral EHR / PM Contract Advisory',
-      examples: 'EMR Pulse Optimization & Vendor Selection',
+      examples: 'ZSRev Optimization & Vendor Selection',
       whatToLookFor:
         'Benchmark implementation fees, per-provider minimums, and termination clauses across shortlisted vendors before committing.',
     },
