@@ -1,4 +1,5 @@
-import { Moon, Sun } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { ChevronDown, Moon, Sun } from 'lucide-react';
 import type { ThemeMode } from '../App';
 
 interface HeaderProps {
@@ -24,6 +25,13 @@ interface HeaderProps {
   onNavigateServices: () => void;
   onNavigateAbout: () => void;
   onNavigateContact: () => void;
+  onNavigateBenchmark?: () => void;
+  onNavigateDenialCheck?: () => void;
+  onNavigateNpiLookup?: () => void;
+  onNavigatePayerDirectory?: () => void;
+  onNavigateCredentialingChecklist?: () => void;
+  onNavigateModifierGuide?: () => void;
+  onNavigateTimelyFiling?: () => void;
   authUserEmail?: string | null;
   authUserDisplayName?: string | null;
   isAuthenticated?: boolean;
@@ -47,6 +55,17 @@ export function Header({
   const isServicesActive = currentStep === 'services';
   const isFreeToolsActive = currentStep === 'cybersecurity' || currentStep === 'denial-check' || currentStep === 'npi-lookup' || currentStep === 'payer-directory' || currentStep === 'credentialing-checklist' || currentStep === 'modifier-guide' || currentStep === 'timely-filing';
   const isContactActive = currentStep === 'contact';
+
+  const [openMenu, setOpenMenu] = useState<null | 'services' | 'tools'>(null);
+  const navRef = useRef<HTMLElement | null>(null);
+
+  useEffect(() => {
+    const onDocClick = (e: MouseEvent) => {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) setOpenMenu(null);
+    };
+    document.addEventListener('mousedown', onDocClick);
+    return () => document.removeEventListener('mousedown', onDocClick);
+  }, []);
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur-md dark:border-white/10 dark:bg-[#070A0E]/90">
@@ -86,49 +105,70 @@ export function Header({
 
         {/* EXACT ORDER: About | Our Services | Free Security Tools */}
         <nav
+          ref={navRef}
           aria-label="Primary Navigation"
           className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700 dark:text-slate-300"
         >
           <button
             type="button"
-            onClick={(e) => {
-              e.preventDefault();
-              onNavigateAbout();
-            }}
-            className="hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            onClick={(e) => { e.preventDefault(); onNavigateAbout(); }}
+            aria-current={currentStep === 'about' ? 'page' : undefined}
+            className={`hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${currentStep === 'about' ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}`}
           >
             About
           </button>
 
-          <button
-            type="button"
-            onClick={(e) => {
-              e.preventDefault();
-              onNavigateServices();
-            }}
-            aria-current={isServicesActive ? 'page' : undefined} className={"hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer" + (isServicesActive ? " text-[#0F766E] dark:text-[#14B8A6] font-semibold" : "")}
-          >
-            Our Services
-          </button>
+          <div className="relative">
+            <button
+              type="button"
+              onClick={(e) => { e.preventDefault(); setOpenMenu(openMenu === 'services' ? null : 'services'); }}
+              aria-expanded={openMenu === 'services'}
+              aria-current={isServicesActive ? 'page' : undefined}
+              className={`inline-flex items-center gap-1 hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${isServicesActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}`}
+            >
+              Services
+              <ChevronDown className="h-3.5 w-3.5" />
+            </button>
+            {openMenu === 'services' && (
+              <div className="absolute left-0 mt-2 w-64 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg dark:border-white/15 dark:bg-[#0B1017]">
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateServices(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">All Services</button>
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateServices(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">Workflow Optimization</button>
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateServices(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">RCM Consulting &amp; Denial Recovery</button>
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateServices(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">Vendor Selection &amp; Contract Advisory</button>
+              </div>
+            )}
+          </div>
+
+          <div className="relative">
+            <button
+              type="button"
+              onClick={(e) => { e.preventDefault(); setOpenMenu(openMenu === 'tools' ? null : 'tools'); }}
+              aria-expanded={openMenu === 'tools'}
+              aria-current={isFreeToolsActive ? 'page' : undefined}
+              className={`inline-flex items-center gap-1 hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${isFreeToolsActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}`}
+            >
+              Free Tools
+              <ChevronDown className="h-3.5 w-3.5" />
+            </button>
+            {openMenu === 'tools' && (
+              <div className="absolute left-0 mt-2 w-64 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg dark:border-white/15 dark:bg-[#0B1017]">
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateFreeTools(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">All Free Tools</button>
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateBenchmark?.(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">Cost Benchmarking</button>
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateDenialCheck?.(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">Denial Reason Quick-Check</button>
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateNpiLookup?.(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">NPI Registry Lookup</button>
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigatePayerDirectory?.(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">Payer Directory</button>
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateCredentialingChecklist?.(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">Credentialing Checklist</button>
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateModifierGuide?.(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">Modifier Guide</button>
+                <button type="button" onClick={() => { setOpenMenu(null); onNavigateTimelyFiling?.(); }} className="block w-full rounded-lg px-3 py-2 text-left text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/10">Timely Filing Calculator</button>
+              </div>
+            )}
+          </div>
 
           <button
             type="button"
-            onClick={(e) => {
-              e.preventDefault();
-              onNavigateFreeTools();
-            }}
-            aria-current={isFreeToolsActive ? 'page' : undefined} className={"hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer" + (isFreeToolsActive ? " text-[#0F766E] dark:text-[#14B8A6] font-semibold" : "")}
-          >
-            Free Security Tools
-          </button>
-
-          <button
-            type="button"
-            onClick={(e) => {
-              e.preventDefault();
-              onNavigateContact();
-            }}
-            aria-current={isContactActive ? 'page' : undefined} className={"hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer" + (isContactActive ? " text-[#0F766E] dark:text-[#14B8A6] font-semibold" : "")}
+            onClick={(e) => { e.preventDefault(); onNavigateContact(); }}
+            aria-current={isContactActive ? 'page' : undefined}
+            className={`hover:text-[#0F766E] dark:hover:text-[#14B8A6] transition-colors whitespace-nowrap shrink-0 cursor-pointer ${isContactActive ? 'text-[#0F766E] dark:text-[#14B8A6] font-semibold' : ''}`}
           >
             Contact
           </button>

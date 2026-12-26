@@ -35,13 +35,13 @@ export const LandingView = ({
         <div className="relative max-w-3xl">
           <div className="flex flex-col justify-center">
             <span className="inline-flex w-fit items-center rounded-md border border-teal-700/20 bg-teal-50 px-2.5 py-1 text-xs font-bold text-[#0F766E] dark:border-[#14B8A6]/30 dark:bg-[#14B8A6]/10 dark:text-[#14B8A6]">
-              ZSREV Resolution · 4.5 hrs/wk saved
+              HIPAA-aware workflows · Zero PHI · BAA on request
             </span>
             <h1 className="mt-4 font-display text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl leading-tight">
               Clear Your Prior Authorization Backlog in 24 Hours.
             </h1>
             <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
-              Manual re-keying delays schedules, staff capacity, and cashflow. Claim your first three authorizations or quantify your leakage with the live calculators.
+              Manual re-keying slows scheduling, burns staff hours, and delays collectible cash. Claim your first three prior authorizations or quantify your revenue leakage with the live calculators below.
             </p>
             <div className="mt-6 flex flex-col sm:flex-row gap-3">
               <button
@@ -61,7 +61,7 @@ export const LandingView = ({
             </div>
             <div className="mt-4 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
               <ShieldCheck className="h-4 w-4 text-[#0F766E] dark:text-[#14B8A6]" />
-              <span>Zero PHI · Handled under signed BAA · No EMR migration required</span>
+              <span>Zero PHI · BAA available on request · No EMR migration required</span>
             </div>
           </div>        </div>
       </section>
@@ -97,13 +97,13 @@ export const LandingView = ({
             </h2>
             <div className="mt-5 space-y-4 text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-300">
               <p>
-                The EMR and RCM world runs on misaligned incentives. Practices book demos that never happen. Vendors spend heavily on G2 and Capterra and still get appointments that produce zero results.
+                Healthcare IT runs on misaligned incentives. Independent practices are sold demos that never happen, multi-year contracts with hidden fees, and "AI" features that never touch the real bottleneck. Vendors spend heavily on G2 and Capterra — and still convert almost none of it into working software.
               </p>
               <p>
-                ZSREV is HIPAA-certified, with experience on both the provider and vendor side — giving both a clear read on where things are actually leaking before another contract is signed.
+                ZSRev is a vendor-neutral advisory led by <span className="font-semibold text-slate-900 dark:text-white">Syed Zahid Ali</span>, with experience on both the provider and vendor side. We use HIPAA-aware workflows, never store PHI, and make a signed BAA available on request.
               </p>
               <p>
-                No PHI. No patient data. A few quick questions, a clear map of where to look next, and 24-hour prior authorization triage when you are ready to clear the backlog.
+                No PHI. No patient data. A few quick questions, a clear map of where revenue is actually leaking, and 24-hour prior authorization triage when you are ready to clear the backlog.
               </p>
             </div>
           </div>

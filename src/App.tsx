@@ -470,6 +470,13 @@ export default function App() {
         onNavigateServices={handleNavigateServices}
         onNavigateAbout={handleNavigateAbout}
         onNavigateContact={handleNavigateContact}
+        onNavigateBenchmark={handleNavigateBenchmark}
+        onNavigateDenialCheck={handleNavigateDenialCheck}
+        onNavigateNpiLookup={handleNavigateNpiLookup}
+        onNavigatePayerDirectory={handleNavigatePayerDirectory}
+        onNavigateCredentialingChecklist={handleNavigateCredentialingChecklist}
+        onNavigateModifierGuide={handleNavigateModifierGuide}
+        onNavigateTimelyFiling={handleNavigateTimelyFiling}
         authUserEmail={authUser?.email ?? null}
         authUserDisplayName={authUser?.displayName?.trim() || null}
         isAuthenticated={Boolean(authUser)}
