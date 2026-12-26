@@ -45,7 +45,7 @@ export type ThemeMode = 'light' | 'dark';
 
 const THEME_STORAGE_KEY = 'zsrev-theme';
 const DIAGNOSTIC_API_URL =
-  'https://zsrev-diagnostic.zahidshah343.workers.dev';
+  'https://zsrev-diag-ai.zahidshah343.workers.dev';
 
 function resolvePathState(pathname: string): { step: AppStep; seoRoute: SeoRouteKey } {
   const normalized = pathname.replace(/\/+$/, '') || '/';
