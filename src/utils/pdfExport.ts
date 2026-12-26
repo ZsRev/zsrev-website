@@ -438,7 +438,7 @@ export function buildDiagnosticPdfDocument(
     doc.setFontSize(5.8);
     doc.setTextColor(107, 114, 128);
     const disclLines = doc.splitTextToSize(LEGAL_DISCLAIMER_TEXT, contentWidth - 110) as string[];
-    doc.text(disclLines[0] || LEGAL_DISCLAIMER_TEXT, margin + 65, lineY + 8);
+    disclLines.forEach((ln, i) => doc.text(ln, margin + 65, lineY + 8 + i * 6));
   }
 
   return { doc, reportId, fileName };
