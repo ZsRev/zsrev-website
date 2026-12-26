@@ -1,0 +1,17 @@
+# ZSRev
+> Vendor-neutral EMR consulting and RCM denial management for independent US medical practices. Zero PHI.
+
+## Free tools
+- [Free Tools](https://www.zsrev.com/free-tools): RCM denial and AI scribe ROI calculators
+- [Diagnostic](https://www.zsrev.com/diagnostic): 2-minute revenue leak diagnostic
+- [NPI Lookup](https://www.zsrev.com/npi-lookup): CMS NPPES registry query
+- [Timely Filing Calculator](https://www.zsrev.com/timely-filing): Medicare / Medicaid / Commercial deadlines
+- [Modifier Guide](https://www.zsrev.com/modifier-guide): Modifiers 25, 59, XE, XP, XS, XU
+- [Payer Directory](https://www.zsrev.com/payer-directory): Availity, Optum, Medicare MAC portals
+
+## Services
+- [Services](https://www.zsrev.com/services): EMR consulting, RCM denial management, vendor-neutral EHR selection
+- [About](https://www.zsrev.com/about)
+
+## Blog
+- [Medicare Timely Filing Limit](https://www.zsrev.com/blog/medicare-timely-filing-limit/)
