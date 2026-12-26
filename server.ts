@@ -720,7 +720,7 @@ ${vendorCatalogText}`;
     let attachmentFileName =
       typeof req.body?.fileName === 'string' && req.body.fileName.trim()
         ? sanitizeHeaderValue(req.body.fileName.trim())
-        : `EMR-Pulse-Report-${(reportId || 'EP-2026').replace('#', '')}.pdf`;
+        : `ZSRev-Report-${(reportId || 'EP-2026').replace('#', '')}.pdf`;
 
     if (report && answers) {
       const generated = buildDiagnosticPdfDocument(report, answers, reportId, pdfTheme);

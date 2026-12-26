@@ -8,7 +8,7 @@ import { auth } from './firebase';
 
 export const GMAIL_SCOPES = ['https://www.googleapis.com/auth/gmail.send'] as const;
 
-export const SENDER_ADVISOR_EMAIL = 'emrpulse.us@gmail.com';
+export const SENDER_ADVISOR_EMAIL = 'ali@zsrev.com';
 
 let isSigningIn = false;
 // In-memory Gmail access token cache only (never stored in localStorage or sessionStorage)

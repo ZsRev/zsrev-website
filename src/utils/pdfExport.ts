@@ -37,7 +37,7 @@ export function buildDiagnosticPdfDocument(
 
   const randomFour = Math.floor(1000 + Math.random() * 9000);
   const reportId = reportIdOverride || `#EP-2026-${randomFour}`;
-  const fileName = `EMR-Pulse-Report-${reportId.replace('#', '')}.pdf`;
+  const fileName = `ZSRev-Report-${reportId.replace('#', '')}.pdf`;
 
   const parsedDate = Date.parse(report.generatedAt);
   const formattedTimestamp = Number.isNaN(parsedDate)
@@ -429,7 +429,7 @@ export function buildDiagnosticPdfDocument(
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(6.5);
     doc.setTextColor(107, 114, 128);
-    doc.text('emrpulse.us', margin, lineY + 8);
+    doc.text('zsrev.com', margin, lineY + 8);
     doc.text(`Page ${p} of ${totalPages}`, pageWidth - margin, lineY + 8, {
       align: 'right',
     });

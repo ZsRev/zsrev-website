@@ -37,7 +37,7 @@ export const SEO_ROUTES: Record<SeoRouteKey, SeoConfig> = {
   'free-tools': {
     title: 'Free RCM Denial & AI Scribe Calculators | ZSRev',
     description:
-      'Free RCM denial management & AI scribe ROI tools for independent medical practices. Estimate lost revenue & EMR consulting savingsâ€”zero PHI.',
+      'Free RCM denial management & AI scribe ROI tools for independent medical practices. Estimate lost revenue & EMR consulting savings–zero PHI.',
     path: '/free-tools',
   },
   benchmark: {

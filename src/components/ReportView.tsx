@@ -190,7 +190,7 @@ export function ReportView({
     const num = Math.floor(1000 + Math.random() * 9000);
     return `#EP-2026-${num}`;
   }, [report.generatedAt]);
-  const attachmentFileName = `EMR-Pulse-Report-${reportId.replace('#', '')}.pdf`;
+  const attachmentFileName = `ZSRev-Report-${reportId.replace('#', '')}.pdf`;
 
   const pathMeta =
     STRUGGLE_PATHS.find((item) => item.id === answers.strugglePath) ?? STRUGGLE_PATHS[0];
